@@ -1,0 +1,32 @@
+/* Paired postcard views; all images retain their complete borders. */
+.prose [id^="dna-town-pair-"]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start;margin:30px 0}
+.prose [id^="dna-town-pair-"] figure{margin:0;min-width:0}
+.prose [id^="dna-town-pair-"] img{width:100%;height:280px;object-fit:contain;margin:0 auto 14px}
+.prose figcaption{font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.6;color:var(--muted)}
+@media(max-width:650px){.prose [id^="dna-town-pair-"]{grid-template-columns:1fr;gap:25px}.prose [id^="dna-town-pair-"] img{height:auto;max-height:520px}}
+.prose figure > a > img{max-width:100%}
+
+#dna-river-map{margin:24px 0 32px}
+#dna-river-plate{position:relative;background:#e6eef0}
+#dna-river-plate img{width:100%;height:auto;max-height:none;display:block;margin:0}
+#dna-river-plate a{position:absolute;overflow:hidden;font-size:0;color:transparent;border-radius:4px}
+#dna-river-plate a:hover,#dna-river-plate a:focus-visible{outline:2px solid #264f45;outline-offset:1px;background:rgba(38,79,69,.09)}
+#dna-river-map figcaption{margin-top:9px}
+#dna-river-index{display:none}
+.story [id^="dna-river-"]{scroll-margin-top:24px}
+@media(max-width:680px){
+  #dna-river-map{margin-bottom:16px}
+  #dna-river-plate a{display:none}
+  #dna-river-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px;padding:0;list-style:none;margin:0 0 28px;font:14px/1.45 Arial,sans-serif}
+  #dna-river-index a{display:block;padding:6px 0}
+}
+#dna-river-plate a[href="#dna-river-montrose"]{left:16.43519%;top:14.89362%;width:15.27778%;height:4.53901%}
+#dna-river-plate a[href="#dna-river-dunk"]{left:23.98148%;top:67.23404%;width:12.77778%;height:4.53901%}
+#dna-river-plate a[href="#dna-river-west"]{left:28.51852%;top:79.57447%;width:18.88889%;height:4.53901%}
+#dna-river-plate a[href="#dna-river-north"]{left:35.64815%;top:49.50355%;width:12.96296%;height:4.53901%}
+#dna-river-plate a[href="#dna-river-hillsborough"]{left:48.14815%;top:82.97872%;width:17.59259%;height:4.53901%}
+#dna-river-plate a[href="#dna-river-winter"]{left:47.87037%;top:42.97872%;width:13.51852%;height:4.53901%}
+#dna-river-plate a[href="#dna-river-morell"]{left:61.85185%;top:41.98582%;width:13.33333%;height:4.53901%}
+#dna-river-plate a[href="#dna-river-fortune"]{left:77.82407%;top:69.36170%;width:14.35185%;height:4.53901%}
+#dna-river-plate a[href="#dna-river-montague"]{left:73.93519%;top:78.86525%;width:15.83333%;height:4.53901%}
+#dna-river-plate a[href="#dna-river-murray"]{left:76.15741%;top:90.21277%;width:13.98148%;height:4.53901%}
