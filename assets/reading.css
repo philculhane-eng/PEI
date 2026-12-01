@@ -1,0 +1,160 @@
+/* Keep the reading experience consistent across the collection and its stories. */
+body[data-view="story"] .story > h1 {
+  max-width: 25ch;
+  font-size: clamp(34px, 4.5vw, 48px);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.story .prose > p {
+  max-width: 78ch;
+}
+
+.story .prose figcaption {
+  color: var(--muted);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.story-image figure {
+  margin: 22px 0;
+}
+
+.story-image img {
+  display: block;
+  width: auto;
+  height: auto;
+  margin-inline: auto;
+}
+
+.story-table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.story-table-scroll > table {
+  border-collapse: collapse;
+  font-size: 0.9em;
+}
+
+.story-table-scroll th,
+.story-table-scroll td {
+  padding: 0.55em;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.story-links summary {
+  cursor: pointer;
+  font: 21px/1.4 Georgia, serif;
+}
+
+.story-links summary span {
+  color: var(--muted);
+  font: 14px/1.4 Arial, sans-serif;
+}
+
+.story-links ul {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+}
+
+.story-links a {
+  overflow-wrap: anywhere;
+}
+
+.story-teasers {
+  max-width: 1440px;
+  margin-inline: auto;
+  padding: 34px 5% 38px;
+  border-top: 1px solid var(--line);
+}
+
+.story-teasers-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-bottom: 20px;
+}
+
+.story-teasers-heading h2 {
+  margin: 0;
+  font-size: clamp(27px, 3.2vw, 34px);
+}
+
+.story-teasers-heading > a {
+  font-size: 14px;
+}
+
+.story-teasers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.story-teaser {
+  min-width: 0;
+}
+
+.story-teaser a {
+  display: block;
+  text-decoration: none;
+  border-radius: 3px;
+}
+
+.story-teaser a:hover h3,
+.story-teaser a:focus-visible h3 {
+  text-decoration: underline;
+}
+
+.story-teaser img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: contain;
+  padding: 10px;
+  background: #e9e4d8;
+  border-radius: 3px;
+}
+
+.story-teaser h3 {
+  margin: 13px 0 6px;
+  font-size: clamp(19px, 2.1vw, 24px);
+  line-height: 1.22;
+  overflow-wrap: anywhere;
+}
+
+.story-teaser p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+@media (max-width: 690px) {
+  .story-teasers-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .story-teaser a {
+    display: grid;
+    grid-template-columns: minmax(84px, 30%) minmax(0, 1fr);
+    align-items: start;
+    gap: 13px;
+  }
+
+  .story-teaser h3 {
+    margin: 0 0 6px;
+  }
+
+  .story-teaser img {
+    aspect-ratio: 1.5;
+    padding: 5px;
+  }
+}
