@@ -1,6 +1,7 @@
 /* Haslam–Colclough story; uses the existing optimised postcard images. */
 .story{max-width:1080px}#dna-hc-story>p,#dna-hc-story>h2{max-width:76ch;margin-left:auto;margin-right:auto}
 #dna-hc-story>figure{max-width:900px;margin:26px auto 36px}
+#dna-hc-story>#dna-hc-cousins-portrait{max-width:420px}
 #dna-hc-story figure img{display:block;width:100%;height:auto;max-height:none;margin:0;object-fit:contain}
 #dna-hc-story figcaption{font:13px/1.6 Arial,sans-serif;margin-top:9px;color:#53615a}
 #dna-hc-story [id^="dna-hc-grid-"]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:26px 0 40px;align-items:start}
