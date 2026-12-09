@@ -1,0 +1,24 @@
+.prose [id^="dna-town-pair-kleber-"] {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+  margin: 28px 0;
+}
+
+.prose [id^="dna-town-pair-kleber-"] figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.prose [id^="dna-town-pair-kleber-"] img {
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 650px) {
+  .prose [id^="dna-town-pair-kleber-"] {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+}
