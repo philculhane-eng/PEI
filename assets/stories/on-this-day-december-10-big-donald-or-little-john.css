@@ -25,3 +25,27 @@
     grid-template-columns: 1fr;
   }
 }
+
+.prose #dna-bell-cast-date {
+  max-width: 545px;
+  margin: 28px 0;
+}
+
+.prose #dna-bell-cast-date > a {
+  position: relative;
+  display: block;
+  aspect-ratio: 545 / 190;
+  overflow: hidden;
+}
+
+.prose #dna-bell-cast-date img {
+  position: absolute;
+  /* Show the 545 × 190 inscription area of the 4288 × 2848 photograph. */
+  width: 786.79%;
+  left: -245.87%;
+  top: -413.16%;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+}
