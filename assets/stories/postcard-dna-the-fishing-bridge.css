@@ -1,0 +1,25 @@
+.prose [id^="dna-fishing-bridge-"] {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 26px 20px;
+  margin: 24px 0 32px;
+}
+.prose [id^="dna-fishing-bridge-"] figure { margin: 0; min-width: 0; }
+.prose [id^="dna-fishing-bridge-"] img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+.prose #dna-fishing-bridge-details img {
+  width: auto;
+  max-width: 100%;
+  height: clamp(125px, 27vw, 245px);
+  margin-inline: auto;
+}
+@media (max-width: 620px) {
+  .prose #dna-fishing-bridge-fronts,
+  .prose #dna-fishing-bridge-backs,
+  .prose #dna-fishing-bridge-louson { grid-template-columns: 1fr; }
+}

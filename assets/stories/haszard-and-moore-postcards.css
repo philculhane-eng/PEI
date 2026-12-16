@@ -2,3 +2,9 @@
 [id^="dna-sample-back-"]{font:14px/1.7 Arial,sans-serif;margin:20px 0}[id^="dna-sample-back-"]>summary{cursor:pointer}[id^="dna-sample-back-"] figure{max-width:560px;margin:14px auto!important}
 
 #dna-publisher-album-panorama [id^="dna-publisher-grid-"]{grid-template-columns:1fr}#dna-publisher-album-panorama [id^="dna-publisher-grid-"] figure>a{aspect-ratio:auto}#dna-publisher-album-panorama [id^="dna-publisher-grid-"] figure img{height:auto;max-height:none}
+
+#dna-hm-monument { grid-column: 1 / -1; scroll-margin-top: 24px; }
+#dna-hm-monument-images { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.6rem, 2vw, 1.4rem); }
+@media (max-width: 760px) {
+    #dna-hm-monument-images { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

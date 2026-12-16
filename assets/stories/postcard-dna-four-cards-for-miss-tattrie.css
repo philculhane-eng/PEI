@@ -1,0 +1,11 @@
+[data-story] .story { max-width: 1120px; }
+.story .prose > :is(p, h2) { max-width: 760px; margin-inline: auto; }
+[id^="dna-macf-pair-"] { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.6rem, 2.5vw, 1.45rem); align-items: start; margin: .75rem 0 2.5rem; }
+[id^="dna-macf-pair-"][id$="-portrait"] { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+.story [id^="dna-macf-pair-"] figure { min-width: 0; margin: 0; }
+.story [id^="dna-macf-pair-"] figure > a { display: block; padding: 5px; background: #eae6db; border: 1px solid var(--line); }
+.story [id^="dna-macf-pair-"] figure > a:is(:hover, :focus-visible) { border-color: var(--accent); }
+.story [id^="dna-macf-pair-"] img { display: block; width: 100%; height: auto; margin: 0; }
+[id^="dna-macf-pair-"] figcaption { margin-top: .5rem; }
+#dna-macf-other-copies summary { cursor: pointer; font: 20px/1.4 Georgia, serif; }
+@media (max-width: 480px) { .story [id^="dna-macf-pair-"] figure > a { padding: 2px; } }

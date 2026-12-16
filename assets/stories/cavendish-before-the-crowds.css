@@ -1,0 +1,32 @@
+.story .prose #dna-cavendish-opening {
+  margin-top: 0;
+}
+
+.story .prose [id^="dna-cavendish-pair-"] {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(12px, 2.5vw, 24px);
+  margin: 26px 0;
+}
+
+.story .prose [id^="dna-cavendish-pair-"] figure,
+.story .prose [id^="dna-cavendish-pair-"] img {
+  margin: 0;
+}
+
+.story .prose [id^="dna-cavendish-pair-"] img {
+  width: 100%;
+  height: auto;
+}
+
+.story .prose details {
+  margin: 20px 0 28px;
+  padding: 12px 0;
+  border-block: 1px solid #d9d6c8;
+}
+
+.story .prose summary {
+  color: #28594b;
+  cursor: pointer;
+}

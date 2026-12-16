@@ -1,0 +1,25 @@
+.story .prose #ferry-victoria-wharf {
+  margin-top: 0;
+}
+
+.story .prose #ferry-victoria-wrights-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(10px, 2.5vw, 24px);
+  max-width: 690px;
+  margin: 28px auto;
+}
+
+.story .prose #ferry-victoria-wrights-pair figure,
+.story .prose #ferry-victoria-wrights-pair img {
+  margin: 0;
+}
+
+.story .prose #ferry-victoria-wrights-pair img {
+  width: 100%;
+}
+
+.story .prose #ferry-victoria-approach img {
+  width: 100%;
+  max-height: none;
+}
