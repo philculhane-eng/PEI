@@ -1,0 +1,27 @@
+.story .prose img{width:100%;max-width:100%;height:auto;margin:0 auto 8px}
+.prose [id^="dna-crop-"]{position:relative;overflow:hidden;margin:0 0 6px}
+.story .prose [id^="dna-crop-"] img{position:absolute;max-width:none;max-height:none;margin:0}
+.prose summary{font:600 14px/1.5 Arial,sans-serif;color:var(--accent);cursor:pointer;padding:7px 0}
+details[id^="dna-back-"]{margin:-15px 0 26px;border-bottom:1px solid var(--line)}
+.prose details[open] summary{margin-bottom:12px}
+.prose details[id^="dna-back-"] figure{margin:6px 0 16px}
+.prose figcaption a{font-weight:700}
+#dna-notes{border-top:1px solid var(--line);margin-top:36px;padding:12px 0;font:15px/1.6 Arial,sans-serif}
+#dna-notes p{line-height:1.6}
+.story .prose h2{line-height:1.25}
+
+#dna-crop-0{aspect-ratio:53163/25950}
+
+.story .prose #dna-crop-0 img{width:303.030303030303%;left:-166.66666666666666%;top:-148.0%;height:auto;max-width:none;max-height:none}
+
+#dna-crop-1{aspect-ratio:43056/24495}
+
+.story .prose #dna-crop-1 img{width:384.61538461538464%;left:-253.84615384615384%;top:-139.1304347826087%;height:auto;max-width:none;max-height:none}
+
+#dna-crop-2{aspect-ratio:85383/29435}
+
+.story .prose #dna-crop-2 img{width:188.67924528301887%;left:-84.90566037735849%;top:-55.172413793103445%;height:auto;max-width:none;max-height:none}
+
+#dna-crop-3{aspect-ratio:73436/30131}
+
+.story .prose #dna-crop-3 img{width:227.27272727272728%;left:-72.72727272727273%;top:-103.44827586206897%;height:auto;max-width:none;max-height:none}
