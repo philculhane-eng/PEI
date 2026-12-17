@@ -1,0 +1,29 @@
+.story .prose figure{margin:32px auto 36px;max-width:100%}
+.story .prose figure>a{display:block;margin:0 auto 12px;cursor:zoom-in;position:relative;overflow:hidden;box-shadow:0 1px 4px #37250921}
+.story .prose figure img{margin:0;display:block;width:100%;height:auto;max-height:none}
+#dna-charlie-front{width:437px}#dna-charlie-back{width:601px}#dna-charlie-draft{width:674px}#dna-charlie-oath{width:685px}
+.prose h2{line-height:1.22}
+.prose figcaption a:last-child{white-space:nowrap;color:var(--accent);cursor:zoom-in}
+#dna-charlie-sources{font:15px/1.62 Arial,sans-serif;margin:42px 0 20px;border-block:1px solid var(--line)}
+#dna-charlie-sources summary{padding:17px 0;font:21px/1.4 Georgia,serif;cursor:pointer}
+#dna-charlie-sources h3{margin:15px 0 6px;font-size:22px}
+#dna-charlie-sources p{margin:0 0 15px;line-height:1.62}
+@media(max-width:620px){.story .prose figure{margin:25px auto}.prose h2{font-size:29px}}
+@media(max-width:445px){header.site-header{flex-wrap:wrap;gap:4px}header nav{width:100%;gap:24px}.story h1{letter-spacing:-1.1px}}
+@media print{figure{break-inside:avoid}#dna-charlie-front{max-width:3in}#dna-charlie-sources>div{display:block}}
+#dna-charlie-census>a{aspect-ratio:1165/185}
+#dna-charlie-census>a img{position:absolute;max-width:none;width:328.49785%;left:-15.27897%;top:-1070.27027%}
+#dna-charlie-petition>a{aspect-ratio:2628/363}
+#dna-charlie-petition>a img{position:absolute;max-width:none;width:131.27854%;left:-24.58143%;top:-259.22865%}
+#dna-charlie-oath>a{aspect-ratio:2740/1635}
+#dna-charlie-oath>a img{position:absolute;max-width:none;width:131.02190%;left:-14.37956%;top:-38.96024%}
+#dna-charlie-toe>a{aspect-ratio:1031/357}
+#dna-charlie-toe>a img{position:absolute;max-width:none;width:100.00000%;left:0.00000%;top:-358.54342%}
+#reader{background:#172522;color:#fffefa;width:100%;height:100%;max-width:none;max-height:none;padding:0;border:none}
+#reader[open]{display:flex;flex-direction:column}
+#reader::backdrop{background:#172522}
+#tools{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 4%;font:16px/1.25 Arial,sans-serif}
+#tools span{display:flex;gap:7px}#tools button{background:transparent;border:1px solid #f7f5ef73;border-radius:4px;color:inherit;padding:9px 12px;min-width:41px;font-size:16px}#tools button:hover{background:#ffffff1a}#viewport{overflow:auto;min-height:0;flex:1;display:flex;padding:0 0 12px;overscroll-behavior:contain}#full{flex:none;align-self:flex-start;display:block;margin:auto;max-width:none;cursor:zoom-in}
+body:has(#reader[open]){overflow:hidden}
+
+@media(max-width:620px){#tools{font-size:14px;flex-wrap:wrap}#tools button{padding:9px}}
