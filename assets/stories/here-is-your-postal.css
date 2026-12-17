@@ -1,0 +1,47 @@
+#reader{background:#172522;color:#fffefa;width:100%;height:100%;max-width:none;max-height:none;padding:0;border:none}
+#reader[open]{display:flex;flex-direction:column}
+#reader::backdrop{background:#172522}
+#tools{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 4%;font:16px/1.25 Arial,sans-serif}
+#tools span{display:flex;gap:7px}#tools button{background:transparent;border:1px solid #f7f5ef73;border-radius:4px;color:inherit;padding:9px 12px;min-width:41px;font-size:16px}#tools button:hover{background:#ffffff1a}#viewport{overflow:auto;min-height:0;flex:1;display:flex;padding:0 0 12px;overscroll-behavior:contain}#full{flex:none;align-self:flex-start;display:block;margin:auto;max-width:none;cursor:zoom-in}
+body:has(#reader[open]){overflow:hidden}
+
+@media(max-width:620px){#tools{font-size:14px;flex-wrap:wrap}#tools button{padding:9px}}
+
+.story .prose figure img{margin:0;width:100%;max-height:none}
+.story .prose figure>a{display:block;cursor:zoom-in;overflow:hidden;position:relative}
+.prose [id^="dna-blue-pair-"]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:30px 0}
+.story .prose [id^="dna-blue-pair-"] figure{margin:0}
+.story .prose figcaption{margin-top:9px;text-align:left}
+.prose [id^="dna-blue-portrait-"]{max-width:470px;margin-inline:auto}
+.prose details{border-block:1px solid var(--line);padding:14px 0;margin:22px 0;font:15px/1.65 Arial,sans-serif}
+summary{cursor:pointer}
+.prose [id^="dna-blue-notes-"]{font:16px/1.65 Arial,sans-serif}
+.story .prose [id^="dna-blue-notes-"] p{line-height:1.65}
+.story .prose [id^="dna-blue-notes-"] a{overflow-wrap:anywhere}
+.story .prose [id^="dna-blue-clip-"] img{position:absolute;max-width:none;transform-origin:top left}
+@media(max-width:600px){.prose [id^="dna-blue-pair-"]{grid-template-columns:1fr}.story .prose{font-size:18px}.site-header{flex-wrap:wrap}}
+
+.story .prose figure img{height:auto}
+
+.story .prose figure>a{margin:0 auto 12px;box-shadow:0 1px 4px #37250921}
+.story .prose figure img{display:block;height:auto}
+.prose h2{line-height:1.22}
+.prose figcaption a:last-child{white-space:nowrap;color:var(--accent);cursor:zoom-in}
+@media(max-width:620px){.story .prose figure{margin:25px auto}.prose h2{font-size:29px}}
+@media(max-width:445px){header.site-header{flex-wrap:wrap;gap:4px}header nav{width:100%;gap:24px}.story h1{letter-spacing:-1.1px}}
+@media print{figure{break-inside:avoid}}
+#dna-blue-print-3993-front-detail>a{aspect-ratio:1644/218} #dna-blue-print-3993-front-detail>a img{position:absolute;max-width:none;width:100.0%;left:0.0%;top:-366.9724770642202%}
+#dna-blue-print-3997-front{max-width:470px;margin-inline:auto}
+#dna-blue-print-3997-back-detail>a{aspect-ratio:1013/365} #dna-blue-print-3997-back-detail>a img{position:absolute;max-width:none;width:162.38894373149063%;left:0.0%;top:124.65753424657534%;transform:rotate(-90deg)}
+#dna-blue-print-3997-back-detail-extra>a{aspect-ratio:1090/192} #dna-blue-print-3997-back-detail-extra>a img{position:absolute;max-width:none;width:150.91743119266056%;left:-38.53211009174312%;top:-287.5%}
+#dna-blue-print-3993-back-detail>a{aspect-ratio:875/196} #dna-blue-print-3993-back-detail>a img{position:absolute;max-width:none;width:187.0857142857143%;left:-78.51428571428572%;top:-279.0816326530612%}
+#dna-blue-print-3003-front{max-width:470px;margin-inline:auto}
+#dna-blue-print-4000-front-detail>a{aspect-ratio:955/396} #dna-blue-print-4000-front-detail>a img{position:absolute;max-width:none;width:173.0890052356021%;left:-67.74869109947645%;top:-118.68686868686869%}
+#dna-blue-print-3994-front-detail>a{aspect-ratio:490/92} #dna-blue-print-3994-front-detail>a img{position:absolute;max-width:none;width:335.51020408163265%;left:-186.53061224489795%;top:-996.7391304347826%}
+#dna-blue-print-margate-front-detail>a{aspect-ratio:1018/450} #dna-blue-print-margate-front-detail>a img{position:absolute;max-width:none;width:161.98428290766208%;left:0.0%;top:100.0%;transform:rotate(-90deg)}
+#dna-blue-print-margate-back-detail>a{aspect-ratio:750/189} #dna-blue-print-margate-back-detail>a img{position:absolute;max-width:none;width:219.73333333333332%;left:-39.333333333333336%;top:-47.61904761904762%}
+#dna-blue-print-3994-back-detail>a{aspect-ratio:750/189} #dna-blue-print-3994-back-detail>a img{position:absolute;max-width:none;width:218.93333333333334%;left:-36.53333333333333%;top:-50.264550264550266%}
+#dna-blue-print-3993-back-detail-extra>a{aspect-ratio:750/189} #dna-blue-print-3993-back-detail-extra>a img{position:absolute;max-width:none;width:218.26666666666668%;left:-34.0%;top:-57.67195767195767%}
+#dna-blue-print-3991-back-detail>a{aspect-ratio:750/189} #dna-blue-print-3991-back-detail>a img{position:absolute;max-width:none;width:219.73333333333332%;left:-37.06666666666667%;top:-65.07936507936508%}
+#dna-blue-print-3993-back-detail-extra-extra>a{aspect-ratio:539/169} #dna-blue-print-3993-back-detail-extra-extra>a img{position:absolute;max-width:none;width:303.71057513914656%;left:-124.860853432282%;top:-500.5917159763314%}
+#dna-blue-print-3823-back-detail>a{aspect-ratio:863/288} #dna-blue-print-3823-back-detail>a img{position:absolute;max-width:none;width:191.54113557358053%;left:-2.8968713789107765%;top:-252.77777777777777%}
