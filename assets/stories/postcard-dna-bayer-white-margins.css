@@ -24,3 +24,10 @@
 #dna-wider[open] summary,#dna-sources[open] summary{margin-bottom:18px}
 @media(max-width:800px){#dna-signed,#dna-unsigned,#dna-probable,#dna-broader{grid-template-columns:repeat(2,minmax(0,1fr))}#dna-history table{min-width:670px}}
 @media(max-width:520px){#dna-signed,#dna-unsigned,#dna-probable,#dna-broader,#dna-backs,#dna-pair,#dna-messages,#dna-fishing{grid-template-columns:1fr;gap:25px}#dna-wider,#dna-sources{padding:15px}#dna-history th,#dna-history td{padding:12px}}
+
+#dna-montague-hands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;max-width:800px;margin:1.6rem auto}
+#dna-montague-hands figure{margin:0;min-width:0}
+#dna-montague-hands figure > a:first-child{display:block;overflow:hidden;aspect-ratio:1.1}
+#dna-montague-hands figure > a:first-child img{display:block;width:242%;max-width:none;height:auto;max-height:none;margin:0;transform:translateY(-66%)}
+#dna-montague-hands figcaption{font-size:.94rem;line-height:1.4;padding:.5rem 0}
+@media(max-width:520px){#dna-montague-hands{grid-template-columns:1fr}}
