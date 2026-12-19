@@ -1,0 +1,6 @@
+.story .prose img[src$="pei-postcards-souris.svg"] {
+  width: min(100%, 478px);
+  height: auto;
+  margin-block: 2.25rem;
+}
+.story .prose figure a img {width: 100%; height: auto; margin-bottom: 12px}

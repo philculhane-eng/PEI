@@ -148,3 +148,24 @@
  .story-summary {font-size:13px}
  .story-cover {padding:5px}
 }
+
+/* Souris, postcard 0556. The outlined lettering scales with the illustration. */
+header.souris-header {padding-block:17px}
+.brand img.site-wordmark {display:block;width:clamp(305px,25.5vw,356px);height:auto;mix-blend-mode:normal}
+.footer-links a {white-space:nowrap}
+@media(max-width:950px){
+  .brand img.site-wordmark {width:300px}
+}
+@media(max-width:700px){
+  .brand img.site-wordmark {width:min(48vw,275px)}
+  header.souris-header {padding-block:14px}
+  footer {flex-wrap:wrap;gap:8px;line-height:2}
+}
+@media(max-width:530px){
+  header.souris-header {flex-direction:column;gap:5px;padding-top:14px;padding-bottom:4px}
+  .brand img.site-wordmark {width:min(78vw,289px)}
+  .souris-header nav {gap:32px}
+  .souris-header nav a {font-size:13px}
+  footer {flex-direction:column;align-items:center;text-align:center}
+  .footer-links {display:flex;flex-wrap:wrap;justify-content:center;gap:2px 8px}
+}
