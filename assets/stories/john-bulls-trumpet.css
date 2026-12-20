@@ -1,0 +1,47 @@
+.story{max-width:1000px}
+.story>:not(.prose),#dna-trumpet>p,#dna-trumpet>h2,#dna-trumpet details,#dna-trumpet :is(#dna-trumpet-block-2,#dna-trumpet-block-3,#dna-trumpet-block-6,#dna-trumpet-block-9,#dna-trumpet-block-10),#dna-trumpet-notes{max-width:720px;margin-inline:auto}
+#dna-trumpet :is(#dna-trumpet-block-1){font-size:1.18em;font-style:italic;line-height:1.42;text-wrap:balance}
+#dna-trumpet h2{line-height:1.22;text-wrap:balance}
+#dna-trumpet p{line-height:1.68;text-wrap:pretty}
+#dna-trumpet figure{margin:1.5em auto;break-inside:avoid}
+#dna-trumpet :is(#dna-trumpet-block-7){max-width:760px}
+#dna-trumpet figcaption{margin:.6rem 0 0}
+#dna-trumpet img,#dna-trumpet svg,#viewer>*{display:block;width:100%;height:auto;max-width:100%;max-height:none;margin:0}
+#dna-trumpet button,#trumpet-zoom button{cursor:pointer;font:inherit;color:inherit}
+#dna-trumpet .zoom{width:100%;position:relative;cursor:zoom-in;padding:0;border:0;background:transparent;display:block}
+#dna-trumpet .zoom:after{content:'+';position:absolute;bottom:6px;right:6px;display:grid;place-items:center;color:white;background:#153e3eea;border-radius:50%;width:30px;height:30px;font:22px/1 system-ui}
+#dna-trumpet .zoom:hover:after{background:var(--accent)}
+#dna-trumpet :is(:is(#dna-trumpet-block-3,#dna-trumpet-block-9),:is(#dna-trumpet-block-10,#dna-trumpet-block-11),:is(#dna-trumpet-block-12)) .zoom:after{width:21px;height:21px;right:-6px;bottom:-5px;font-size:16px}
+#dna-trumpet :is(#dna-trumpet-block-5,#dna-trumpet-block-11,#dna-trumpet-block-12){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start;margin:1.6em auto}
+#dna-trumpet :is(#dna-trumpet-block-5,#dna-trumpet-block-11,#dna-trumpet-block-12) figure{margin:0;min-width:0}
+#dna-trumpet :is(#dna-trumpet-block-10,#dna-trumpet-block-11){max-width:940px}
+#dna-trumpet :is(#dna-trumpet-block-12){max-width:800px}
+#dna-trumpet details{border-block:1px solid var(--line)}
+#dna-trumpet summary{font:600 16px/1.5 system-ui;padding:12px 0;cursor:pointer;color:var(--accent)}
+#dna-trumpet .controls{display:flex;gap:12px;align-items:center;justify-content:center;margin:9px auto;max-width:635px}
+#dna-trumpet .controls input{accent-color:var(--accent);min-width:35px;cursor:ew-resize;flex:1;margin:0;padding:0}
+#dna-trumpet .controls button{border:0;background:none;font:600 15px/1.4 system-ui;color:var(--accent);padding:.4em 0}
+#dna-trumpet .controls button:hover{text-decoration:underline}
+#dna-trumpet :is(#dna-trumpet-block-8){margin:1em auto;width:fit-content;border-block:1px solid var(--line);padding:.5em .8em;font:clamp(20px,4.2vw,32px)/1.52 'Courier New',monospace;letter-spacing:.07em;white-space:nowrap;break-inside:avoid}
+#dna-trumpet :is(#dna-trumpet-block-8) div+div{color:var(--accent)}
+#dna-trumpet-notes{border-top:1px solid var(--line);margin-top:3em;color:var(--muted);font:15px/1.5 system-ui}
+#dna-trumpet-notes h2{font:600 18px system-ui;margin:1.3em 0 .6em}
+#trumpet-zoom{max-width:97vw;max-height:96vh;margin:auto;padding:0;background:#143535;color:white;border:0}
+#trumpet-zoom::backdrop{background:#071612e8}
+#trumpet-zoom form{display:flex;justify-content:flex-end;align-items:center;gap:.65em;padding:8px 12px;font:16px/1.5 system-ui}
+#trumpet-zoom button{background:none;border:1px solid #a0b4ad;border-radius:4px;padding:4px 13px}
+#viewer{max-height:82vh;max-width:96vw;overflow:auto;overscroll-behavior:contain;background:#f8f5ed}
+#viewer>*{margin:auto;max-width:96vw;max-height:81vh;object-fit:contain;cursor:zoom-in}
+#viewer.large>*{max-width:none;max-height:none;cursor:zoom-out}
+@media(max-width:675px){
+ #dna-trumpet :is(#dna-trumpet-block-5,#dna-trumpet-block-11,#dna-trumpet-block-12){grid-template-columns:1fr}
+ #dna-trumpet .controls{gap:8px}
+ #dna-trumpet .controls button{font-size:13px}
+ #dna-trumpet :is(#dna-trumpet-block-3,#dna-trumpet-block-9) .zoom:after{display:none}
+}
+@media print{
+ #dna-trumpet .zoom:after,#trumpet-zoom,#dna-trumpet .controls,#dna-trumpet-hint,#dna-trumpet details{display:none!important}
+ #dna-trumpet #card-overlay{opacity:0!important}
+ #dna-trumpet figure :is(img,svg){max-height:4.3in;object-fit:contain}
+ #dna-trumpet :is(#dna-trumpet-block-5,#dna-trumpet-block-11,#dna-trumpet-block-12){break-inside:avoid}
+}
