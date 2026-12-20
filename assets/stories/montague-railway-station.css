@@ -1,0 +1,17 @@
+/* Postcard details from the original catalogue scans. */
+.prose [id^="dna-enlargement-"] > a{display:block;padding:0;background:transparent}
+.prose [id^="dna-enlargement-"] figcaption{margin-top:.55rem;font:14px/1.5 system-ui,sans-serif;color:var(--muted)}
+#dna-window-4623-1{display:block;position:relative;overflow:hidden;width:100%;aspect-ratio:775/410}
+#dna-window-4623-1 img{display:block;position:absolute;max-width:none;max-height:none;object-fit:fill;margin:0;left:-47.2258065%;top:-97.5609756%;width:216.9032258%;height:265.8536585%;}
+#dna-window-4623b-2{display:block;position:relative;overflow:hidden;width:100%;aspect-ratio:582/646}
+#dna-window-4623b-2 img{display:block;position:absolute;max-width:none;max-height:none;object-fit:fill;margin:0;left:0.0000000%;top:-65.3250774%;width:289.1752577%;height:169.3498452%;}
+#dna-close-station{display:grid;grid-template-columns:1.95fr 1fr;align-items:start;gap:20px;margin:1.75rem 0;} #dna-close-station figure{min-width:0;margin:0}
+@media(max-width:650px){#dna-close-station{grid-template-columns:minmax(0,1fr)}}
+#dna-close-station figure:last-child{width:100%;max-width:300px;margin-inline:auto}
+#dna-window-4623b-2{transform-origin:center}
+#dna-window-4623b-2.turned{transform:rotate(-33deg) scale(.69)}
+@media(prefers-reduced-motion:no-preference){#dna-window-4623b-2{transition:transform .47s cubic-bezier(.3,.7,.2,1)}}
+#dna-enlargement-4623b-2>a{overflow:hidden}
+#dna-enlargement-4623b-2 button{display:block;background:#173c38;color:white;cursor:pointer;border:0;border-radius:4px;margin-top:10px;padding:11px 14px;font:600 14px/1.4 system-ui,sans-serif}
+#dna-enlargement-4623b-2 button:hover{background:#8c3e21}
+@media print{#dna-enlargement-4623b-2 button{display:none}}

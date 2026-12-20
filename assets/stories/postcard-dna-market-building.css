@@ -26,3 +26,31 @@
  #dna-evidence{padding:5px 16px}
  #dna-credits{padding:14px}
 }
+/* Postcard details from the original catalogue scans. */
+.prose [id^="dna-enlargement-"] > a{display:block;padding:0;background:transparent}
+.prose [id^="dna-enlargement-"] figcaption{margin-top:.55rem;font:14px/1.5 system-ui,sans-serif;color:var(--muted)}
+#dna-market-slide{max-width:900px;margin:1.7rem auto;--brass:#ffd580}
+#dna-market-slide :is(button,.sides,p){font:14px/1.5 system-ui,sans-serif}
+#dna-market-slide .choices{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+#dna-market-slide button{background:none;color:#173c38;border:1px solid #8d9e94;border-radius:4px;padding:9px 15px;cursor:pointer}
+#dna-market-slide button:hover{background:#e8e2cf}
+#dna-market-slide button[aria-pressed=true]{background:#173c38;border-color:#173c38;color:white}
+#dna-market-slide svg{display:block;width:100%;height:auto;overflow:hidden}
+#dna-market-slide .compare{position:relative;isolation:isolate;overflow:hidden;touch-action:pan-y;--cut:49%;aspect-ratio:1000/470}
+#dna-market-slide .overlay,#dna-market-slide input{position:absolute;inset:0}
+#dna-market-slide .overlay{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#dna-market-slide input{width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none;touch-action:pan-y}
+#dna-market-slide input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:3px;height:100%}
+#dna-market-slide .compare:focus-within{outline:3px solid #8c3e21;outline-offset:4px}
+#dna-market-slide .seam{position:absolute;left:var(--cut);top:0;bottom:0;transform:translateX(-50%);background:var(--brass);width:3px;box-shadow:0 0 4px #051713;pointer-events:none}
+#dna-market-slide .seam b{position:absolute;top:38%;left:50%;transform:translate(-50%,-50%);background:var(--brass);color:#202e25;border:1px solid #5b472c;border-radius:50%;width:37px;height:37px;text-align:center;font:23px/32px system-ui,sans-serif;box-shadow:0 1px 3px #05171370}
+#dna-market-slide .sides{display:flex;justify-content:space-between;gap:12px;font-weight:600;margin-top:10px}
+#dna-market-slide .sides span:last-child{text-align:right}
+#dna-market-slide p{color:var(--muted);margin:8px 0}
+@media(max-width:670px){
+ #dna-market-slide .choices{gap:6px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ #dna-market-slide button{padding:7px 4px;font-size:13px}
+ #dna-market-slide .sides{font-size:12.5px}
+ #dna-market-slide .seam b{width:31px;height:31px;font-size:20px;line-height:26px}
+}
+@media print{#dna-market-slide :is(.choices,.seam b,input,p){display:none}}

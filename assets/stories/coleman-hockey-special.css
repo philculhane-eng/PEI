@@ -1,0 +1,9 @@
+/* Postcard details from the original catalogue scans. */
+.prose [id^="dna-enlargement-"] > a{display:block;padding:0;background:transparent}
+.prose [id^="dna-enlargement-"] figcaption{margin-top:.55rem;font:14px/1.5 system-ui,sans-serif;color:var(--muted)}
+#dna-enlargement-1829-1{max-width:640px;margin-inline:auto}
+#dna-window-1829-1{display:block;position:relative;overflow:hidden;width:100%;aspect-ratio:719/499}
+#dna-window-1829-1 img{display:block;position:absolute;max-width:none;max-height:none;object-fit:fill;margin:0;left:-123.0876217%;top:-75.1503006%;width:229.4853964%;height:203.4068136%;}
+#dna-enlargement-3955-2{max-width:595px;margin-inline:auto}
+#dna-window-3955-2{display:block;position:relative;overflow:hidden;width:100%;aspect-ratio:716/497}
+#dna-window-3955-2 img{display:block;position:absolute;max-width:none;max-height:none;object-fit:fill;margin:0;left:-113.1284916%;top:-9.2555332%;width:231.9832402%;height:206.2374245%;}

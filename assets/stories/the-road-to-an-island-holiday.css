@@ -5,3 +5,12 @@
 .prose figcaption{font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.6;color:var(--muted)}
 @media(max-width:650px){.prose [id^="dna-holiday-pair-"]{grid-template-columns:1fr;gap:25px}.prose [id^="dna-holiday-pair-"] img{height:auto;max-height:520px}}
 .prose figure > a > img{max-width:100%}
+/* Postcard details from the original catalogue scans. */
+.prose [id^="dna-enlargement-"] > a{display:block;padding:0;background:transparent}
+.prose [id^="dna-enlargement-"] figcaption{margin-top:.55rem;font:14px/1.5 system-ui,sans-serif;color:var(--muted)}
+#dna-window-0683b-1{display:block;position:relative;overflow:hidden;width:100%;aspect-ratio:720/215}
+#dna-window-0683b-1 img{display:block;position:absolute;max-width:none;max-height:none;object-fit:fill;margin:0;left:-1.6666667%;top:-81.3953488%;width:230.4166667%;height:491.1627907%;}
+#dna-window-0683-2{display:block;position:relative;overflow:hidden;width:100%;aspect-ratio:754/557}
+#dna-window-0683-2 img{display:block;position:absolute;max-width:none;max-height:none;object-fit:fill;margin:0;left:-100.7957560%;top:-26.7504488%;width:218.9655172%;height:189.4075404%;}
+#dna-close-shaws{display:grid;grid-template-columns:1fr 1.1fr;align-items:start;gap:20px;margin:1.75rem 0;align-items:center;} #dna-close-shaws figure{min-width:0;margin:0}
+@media(max-width:650px){#dna-close-shaws{grid-template-columns:minmax(0,1fr)}}
