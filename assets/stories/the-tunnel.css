@@ -1,0 +1,20 @@
+#dna-tunnel-light{margin:1.4rem auto}
+#dna-tunnel-light .paper{position:relative;isolation:isolate}
+#dna-tunnel-light img{display:block;width:100%;height:auto;max-height:none;object-fit:fill;margin:0}
+#dna-tunnel-light .reverse{opacity:0;position:absolute;inset:0;transform:scaleX(-1);height:100%;mix-blend-mode:multiply}
+#dna-tunnel-light .controls{display:flex;align-items:center;gap:16px;margin:16px 0 4px}
+#dna-tunnel-light :is(button,output,p){font:15px/1.5 system-ui,sans-serif}
+#dna-tunnel-light button{border:0;border-radius:4px;color:white;background:#163a39;padding:11px 16px;cursor:pointer;min-width:168px;font-weight:620}
+#dna-tunnel-light button:hover{background:#904323}
+#dna-tunnel-light input{flex:1;min-width:45px;max-width:100%;height:36px;accent-color:#904323;cursor:ew-resize;margin:0}
+#dna-tunnel-light output{min-width:4.5ch;text-align:right;font-variant-numeric:tabular-nums}
+#dna-tunnel-light p{margin:.6rem 0 0;color:#4a5b55}
+@media(max-width:600px){
+ #dna-tunnel-light .controls{gap:8px}
+ #dna-tunnel-light button{font-size:14px;padding:9px;min-width:135px}
+}
+@media print{
+ #dna-tunnel-light{break-inside:avoid}
+ #dna-tunnel-light .controls,#dna-tunnel-light p{display:none}
+ #dna-tunnel-light .reverse{opacity:.84!important}
+}

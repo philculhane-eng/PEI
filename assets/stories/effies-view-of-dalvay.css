@@ -1,0 +1,16 @@
+#dna-window-4587-1{display:block;position:relative;overflow:hidden;width:100%;aspect-ratio:1800/325}
+#dna-window-4587-1 img{display:block;position:absolute;max-width:none;max-height:none;object-fit:fill;margin:0;left:0.0000000%;top:-216.3076923%;width:100.0000000%;height:316.3076923%;}
+#dna-window-4587-2{display:block;position:relative;overflow:hidden;width:100%;aspect-ratio:1028/140}
+#dna-window-4587-2 img{display:block;position:absolute;max-width:none;max-height:none;object-fit:fill;margin:0;left:100.0000000%;top:-1185.7142857%;width:175.0972763%;height:734.2857143%;transform-origin:0 0;transform:rotate(90deg)}
+#dna-window-4587-3{display:block;position:relative;overflow:hidden;width:100%;aspect-ratio:1080/65}
+#dna-window-4587-3 img{display:block;position:absolute;max-width:none;max-height:none;object-fit:fill;margin:0;left:166.6666667%;top:100.0000000%;width:166.6666667%;height:1581.5384615%;transform-origin:0 0;transform:rotate(180deg)}
+#dna-effie{margin:1.75rem 0}
+#dna-effie figure{margin:1rem 0}
+#dna-effie figcaption{margin:.35rem 0 0}
+@media(max-width:680px){
+ #dna-effie figure{overflow-x:auto;overscroll-behavior-inline:contain;padding-bottom:.5rem}
+ #dna-effie figure>a{display:block;min-width:560px}
+ #dna-effie::before{content:"Scroll sideways to read each strip.";display:block;font:14px/1.5 system-ui,sans-serif;color:#4a5b55}
+ #dna-effie figcaption{position:sticky;left:0}
+}
+@media print{#dna-effie::before{display:none} #dna-effie figure>a{min-width:0}}

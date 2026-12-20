@@ -1,0 +1,8 @@
+#dna-window-4653-1{display:block;position:relative;overflow:hidden;width:100%;aspect-ratio:557/220}
+#dna-window-4653-1 img{display:block;position:absolute;max-width:none;max-height:none;object-fit:fill;margin:0;left:-15.4398564%;top:-40.9090909%;width:293.1777379%;height:488.6363636%;}
+#dna-window-3279b-2{display:block;position:relative;overflow:hidden;width:100%;aspect-ratio:654/166}
+#dna-window-3279b-2 img{display:block;position:absolute;max-width:none;max-height:none;object-fit:fill;margin:0;left:-68.0428135%;top:-538.5542169%;width:249.2354740%;height:641.5662651%;}
+#dna-francis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.17fr);align-items:end;gap:1.2rem;margin:2rem 0}
+#dna-francis figure{margin:0}
+#dna-francis figcaption{margin-top:.5rem}
+@media(max-width:650px){#dna-francis{grid-template-columns:minmax(0,1fr)}}
