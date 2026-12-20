@@ -1,0 +1,48 @@
+.story{max-width:1000px}
+.story>:not(.prose),#dna-boston>p,#dna-boston>h2,#dna-boston .column,#dna-boston-notes{max-width:720px;margin-inline:auto}
+#dna-boston .deck{font-size:1.18em;font-style:italic;line-height:1.42;text-wrap:balance}
+#dna-boston h2{line-height:1.22;text-wrap:balance}
+#dna-boston p{line-height:1.68;text-wrap:pretty}
+#dna-boston figure{margin:1.5em auto;break-inside:avoid}
+#dna-boston .wide{max-width:860px}
+#dna-boston .record{max-width:640px}
+#dna-boston .detail{max-width:445px}
+#dna-boston figcaption{margin:.6rem 0 0}
+#dna-boston img,#dna-boston svg{display:block;width:100%;height:auto;max-width:100%;max-height:none;margin:0}
+#dna-boston svg{overflow:hidden}
+#dna-boston button,#boston-zoom button{cursor:pointer;font:inherit;color:inherit}
+#dna-boston .zoom{width:100%;position:relative;cursor:zoom-in;padding:0;border:0;background:transparent;display:block}
+#dna-boston .zoom:after{content:'+';position:absolute;bottom:-4px;right:-4px;display:grid;place-items:center;color:white;background:#153e3eea;border-radius:50%;width:27px;height:27px;font:21px/1 system-ui}
+#dna-boston .zoom:hover:after{background:var(--accent)}
+#dna-boston .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start;margin:1.6em auto}
+#dna-boston .pair figure{margin:0;min-width:0}
+#dna-boston .mixed{grid-template-columns:2fr 5fr;max-width:900px}
+#dna-boston .mixed:has([data-key="3564-front"]){grid-template-columns:1fr 2fr;max-width:805px}
+#dna-boston .dunk{grid-template-columns:1.068fr 1fr}
+#dna-boston-notes{border-top:1px solid var(--line);margin-top:3em;color:var(--muted);font:15px/1.5 system-ui}
+#dna-boston-notes h2{font:600 18px system-ui;margin:1.3em 0 .6em}
+html:has(#boston-zoom[open]){overflow:hidden}
+#boston-zoom{max-width:97vw;max-height:97vh;margin:auto;padding:0;background:#143535;color:white;border:0}
+#boston-zoom::backdrop{background:#071612e8}
+#boston-zoom form{display:flex;justify-content:flex-end;align-items:center;gap:.5em;padding:8px 10px;font:15px/1.5 system-ui;flex-wrap:wrap}
+#boston-zoom #label{margin-right:auto;font-size:14px}
+#boston-zoom button{background:none;border:1px solid #a0b4ad;border-radius:4px;padding:5px 11px}
+#boston-zoom button:hover{background:#345653}
+#boston-zoom #viewer{max-height:82vh;max-width:96vw;overflow:auto;overscroll-behavior:contain;background:#0b2424}
+#boston-zoom #viewer img{display:block;height:auto;margin:auto;max-width:none;max-height:none;cursor:zoom-in}
+#boston-zoom #viewer.large img{cursor:zoom-out}
+@media(max-width:695px){
+ #dna-boston .pair{display:block}
+ #dna-boston .pair figure+figure{margin-top:22px}
+ #dna-boston .mixed figure:first-child{max-width:min(88%,310px);margin-inline:auto}
+ #dna-boston .zoom:after{width:23px;height:23px}
+ #boston-zoom form{font-size:14px;gap:6px;padding:8px 6px}
+ #boston-zoom button{padding:5px 8px}
+ #boston-zoom #label{font-size:13px}
+}
+@media(max-height:480px){#boston-zoom #viewer{max-height:73vh}}
+@media print{
+ #dna-boston .zoom:after,#boston-zoom{display:none!important}
+ #dna-boston figure :is(img,svg){max-height:4.3in;object-fit:contain}
+ #dna-boston .pair{break-inside:avoid}
+}
