@@ -5,6 +5,8 @@
  const el=id=>host.querySelector('#'+id);
  const grid=el('stories-results'),search=el('story-search'),order=el('story-order');
  const panel=el('stories-topic-panel'),toggle=el('stories-filter-toggle'),notice=el('stories-search-notice');
+ const cardsLink=document.createElement('p');
+ cardsLink.className='other-search';cardsLink.hidden=true;notice.after(cardsLink);
  const buttons=[...host.querySelectorAll('[data-story-topic]')];
  const valid=new Set(buttons.map(b=>b.dataset.storyTopic));
  let topic='all',limit=6,expanded=false,state='idle';
@@ -131,6 +133,12 @@
   toggle.textContent=expanded?'Hide subjects':'Filter by subject';
   el('stories-result-title').textContent=label;
   el('stories-result-count').textContent=waiting?'Searching stories…':Math.min(limit,found.length)+' of '+found.length+(found.length===1?' story':' stories');
+  cardsLink.hidden=!raw;
+  if(raw){
+   const a=document.createElement('a'),url=new URL('../',location.href);
+   url.searchParams.set('q',raw);url.hash='browse';a.href=url.href;
+   a.textContent='Search the postcard catalogue for “'+raw+'” →';cardsLink.replaceChildren(a);
+  }
   notice.hidden=!raw||state!=='error';
   if(!notice.hidden)notice.textContent='Full text couldn’t load. Searching titles, summaries, subjects and card numbers. Reload to try again.';
   el('stories-empty').hidden=Boolean(waiting||found.length);

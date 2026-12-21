@@ -169,3 +169,10 @@ header.souris-header {padding-block:17px}
   footer {flex-direction:column;align-items:center;text-align:center}
   .footer-links {display:flex;flex-wrap:wrap;justify-content:center;gap:2px 8px}
 }
+
+.card-search-tip,#matching-stories,.postcard .hit,.other-search{font:400 14px/1.5 system-ui,sans-serif;color:var(--muted);overflow-wrap:anywhere}
+.card-search-tip{margin:12px 0}.postcard .hit{margin:10px 0 0;font-size:13px;color:var(--ink)}
+.postcard .hit span{display:block;font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.postcard .hit mark{color:inherit;background:#f5e0a2}
+#matching-stories,.other-search{margin:0 0 18px;color:var(--ink)}
+.details-list dd{overflow-wrap:anywhere}
