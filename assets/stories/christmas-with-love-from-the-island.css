@@ -1,17 +1,104 @@
-[data-story="christmas-with-love-from-the-island"] .story{max-width:1080px}
-[data-story="christmas-with-love-from-the-island"] .story>h1{font-size:clamp(34px,4.4vw,54px);max-width:960px}
-[data-story="christmas-with-love-from-the-island"] .prose>p,[data-story="christmas-with-love-from-the-island"] .prose>h2,[data-story="christmas-with-love-from-the-island"] .prose>blockquote{max-width:760px;margin-left:auto;margin-right:auto}
-[data-story="christmas-with-love-from-the-island"] #story-cards{display:none}
-[data-story="christmas-with-love-from-the-island"] .prose>div[id^="dna-"]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 22px;margin:30px 0 44px;align-items:start}
-[data-story="christmas-with-love-from-the-island"] .prose>div[id$="-pair"],[data-story="christmas-with-love-from-the-island"] .prose>div[id$="-four"]{grid-template-columns:repeat(2,minmax(0,1fr))}
-[data-story="christmas-with-love-from-the-island"] .prose figure{margin:0;min-width:0}
-[data-story="christmas-with-love-from-the-island"] .prose figure>a{display:flex;align-items:center;justify-content:center;aspect-ratio:1.45;background:#ebe6da;padding:8px;border:1px solid transparent}
-[data-story="christmas-with-love-from-the-island"] .prose figure img{display:block;width:100%;height:100%;max-height:none;object-fit:contain;margin:0}
-[data-story="christmas-with-love-from-the-island"] .prose figure>a:hover,[data-story="christmas-with-love-from-the-island"] .prose figure>a:focus-visible{border-color:var(--accent)}
-[data-story="christmas-with-love-from-the-island"] .prose figcaption{font-family:Arial,sans-serif;font-size:14px;line-height:1.6;color:var(--muted);padding:12px 2px 0}
-[data-story="christmas-with-love-from-the-island"] .prose figcaption strong{display:block;color:var(--ink);font-size:15px;margin-bottom:5px}
-[data-story="christmas-with-love-from-the-island"] .prose>blockquote{padding:18px 25px;border-left:3px solid #a07736;background:#f2eadb;font-size:1.08em}
-[data-story="christmas-with-love-from-the-island"] #dna-reading-note{max-width:760px;margin:35px auto;padding:18px 22px;background:var(--green);font-size:15px}
-[data-story="christmas-with-love-from-the-island"] #dna-reading-note summary{font-family:Arial,sans-serif;font-weight:600;cursor:pointer}
-@media(max-width:800px){[data-story="christmas-with-love-from-the-island"] .prose>div[id^="dna-"]{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){[data-story="christmas-with-love-from-the-island"] .prose>div[id^="dna-"]{grid-template-columns:1fr;gap:28px}}
+.story{max-width:1060px}
+.story>:not(.prose){margin-inline:auto;max-width:750px}
+.story>h1{text-align:center}
+#dna-yule img{margin:0;max-height:none;padding:0;box-shadow:none;border-radius:0;border:0}
+#dna-yule span[id^="dna-yule-closeup"] img{width:100%}
+#dna-yule{--paper:#faf6eb;--text:#2c3028;--pine:#153f37;--red:#942d33;--line:#d7c8ae;--ochre:#966a36;--sans:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;--read:680px}
+#dna-yule *{box-sizing:border-box}
+#dna-yule{margin:0;color:var(--text);background:var(--paper);font:21px/1.55 Georgia,serif;-webkit-font-smoothing:antialiased}
+#dna-yule a{color:var(--red);text-underline-offset:.18em}
+#dna-yule h2,#dna-yule p{margin:0 auto}
+#dna-yule p,#dna-yule h2{max-width:var(--read)}
+#dna-yule p{margin-bottom:.96em}
+#dna-yule .opening{text-align:center;margin:30px auto 32px}
+#dna-yule .opening p{font-size:clamp(22px,2.3vw,27px);line-height:1.36;margin:0 auto 7px;max-width:715px}
+#dna-yule .chapter{margin:51px auto 0;padding-top:39px;border-top:1px solid var(--line);scroll-margin-top:12px}
+#dna-yule h2{font-size:clamp(36px,4.15vw,53px);line-height:1.12;font-weight:normal;color:var(--pine);margin-bottom:21px;letter-spacing:-.04em}
+#dna-yule blockquote{max-width:var(--read);margin:24px auto;padding:0 0 0 21px;border-left:2px solid #b18950;font-size:1.17em;line-height:1.38;font-style:italic;color:var(--pine)}
+#dna-yule .pair,#dna-yule .trio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:29px;margin:28px 0 36px}
+#dna-yule .trio{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+#dna-yule .pair>*,#dna-yule .trio>*{min-width:0}
+#dna-yule .letter,#dna-yule .inner,#dna-yule .aside{align-items:center}
+#dna-yule .letter>div,#dna-yule .aside>div{padding:0 15px}
+#dna-yule .letter blockquote{margin-bottom:24px;font-size:1.12em}
+#dna-yule .dates{grid-template-columns:1.6fr 1fr;align-items:center;max-width:600px;margin:16px auto 29px}
+#dna-yule .dates .cut{max-width:184px}
+#dna-yule .dates>div:first-child .cut{max-width:340px}
+#dna-yule .dates p,#dna-yule .same p{font:500 14px/1.45 var(--sans);text-align:center;color:#65523d;margin:9px auto 0}
+#dna-yule .card{margin:0;break-inside:avoid;scroll-margin-top:15px;min-width:0}
+#dna-yule .chapter>.card{max-width:760px;margin:28px auto 34px}
+#dna-yule #n1772{max-width:660px}
+#dna-yule .card figcaption{font:15px/1.45 var(--sans);color:#4b574f;margin-top:10px}
+#dna-yule figcaption a{font-weight:650}
+#dna-yule button,#dna-yule summary{background:none;border:none;color:var(--pine);font:550 14px/1.4 var(--sans);cursor:pointer}
+#dna-yule button{border-radius:3px;padding:7px 12px}
+#dna-yule button:hover{background:#e6e7d9}
+#dna-yule button[aria-pressed=true]{background:var(--pine);color:white}
+#dna-yule button:focus-visible,#dna-yule summary:focus-visible,#dna-yule a:focus-visible{outline:3px solid #b35737;outline-offset:3px}
+#dna-yule .paper,#dna-yule .cut,#dna-yule .paper:hover,#dna-yule .cut:hover{padding:0;display:block;border-radius:1px;position:relative;overflow:hidden;width:100%;margin:0 auto;cursor:zoom-in;background:#e7e0d1;box-shadow:0 0 0 1px #5f513b22,0 3px 8px #30261715}
+#dna-yule .paper img{width:100%;height:auto;display:block}
+#dna-yule .cut{max-width:670px;margin:22px auto}
+#dna-yule .cut img,#dna-yule #whole{display:block;position:absolute;top:50%;left:50%;height:auto;transform-origin:0 0;max-width:none}
+#dna-yule .pair .cut{margin:0 auto}
+#dna-yule .letter .cut{margin:22px auto}
+#dna-yule #closeup-1{max-width:475px}
+#dna-yule #closeup-4{max-width:470px}
+#dna-yule #closeup-5{max-width:510px}
+#dna-yule #closeup-6{max-width:480px}
+#dna-yule #closeup-7{max-width:1020px}
+#dna-yule #closeup-13{max-width:330px}
+#dna-yule #closeup-14{max-width:570px}
+#dna-yule #closeup-15{max-width:575px}
+#dna-yule #closeup-16{max-width:350px}
+#dna-yule .tools,#dna-yule #views,#dna-yule #bar{display:flex;align-items:center;flex-wrap:wrap;gap:4px}
+#dna-yule .tools{margin-top:11px}
+#dna-yule .tools .open{margin-left:auto;border:1px solid #bdbca9}
+#dna-yule .trio button:not(.paper){padding:6px 9px;font-size:13px}
+#dna-yule .last{color:var(--red);font:italic 1.65em/1.45 Georgia,serif;margin-bottom:52px}
+#dna-yule .shelf{border-top:3px double var(--line);padding-top:38px}
+#dna-yule .shelf>h2,#dna-yule .shelf>p{text-align:center}
+#dna-yule details{max-width:var(--read);margin:46px auto;border-block:1px solid var(--line);scroll-margin-top:10px}
+#dna-yule details p{font:16px/1.55 var(--sans);color:#435347}
+#dna-yule summary{font-size:17px;padding:15px 0}
+#dna-yule dialog{background:#16221d;color:#fff;width:98vw;max-width:none;height:98vh;height:98dvh;max-height:none;border:none;border-radius:5px;padding:0}
+#dna-yule dialog[open]{display:flex;flex-direction:column}
+#dna-yule dialog::backdrop{background:#0c1613e8}
+html:has(#dna-yule dialog[open]){overflow:hidden}
+#dna-yule #bar{padding:10px 13px}
+#dna-yule #label{margin-right:auto;font:560 15px/1.35 var(--sans);padding:4px}
+#dna-yule #bar button{color:white;border:1px solid #788b7d}
+#dna-yule #bar button:hover,#dna-yule #bar button[aria-pressed=true]{background:var(--paper);color:var(--pine)}
+#dna-yule #bar button:focus-visible{outline-color:#eeb260}
+#dna-yule #port{flex:1;overflow:auto;position:relative;overscroll-behavior:contain}
+#dna-yule #stage{position:relative;overflow:hidden;cursor:zoom-in}
+#dna-yule #stage.magnified{cursor:zoom-out}
+
+@media(max-width:840px){#dna-yule{font-size:19px}
+#dna-yule .trio,#dna-yule .pair{grid-template-columns:1fr;gap:27px}
+#dna-yule .trio>.card{max-width:550px;margin:0 auto;width:100%}
+#dna-yule .dates{grid-template-columns:1.6fr 1fr;gap:19px}
+#dna-yule #label{width:100%;font-size:14px}
+#dna-yule #bar{gap:3px;padding:6px}
+#dna-yule #bar button,#dna-yule .trio button:not(.paper),#dna-yule button{padding:7px 8px;font-size:13px}
+#dna-yule #bar button{padding:7px 6px}
+#dna-yule .letter>div,#dna-yule .aside>div{padding:0}
+#dna-yule .chapter{margin-top:33px;padding-top:28px}
+#dna-yule .opening{margin:23px auto 24px}
+#dna-yule .card figcaption,#dna-yule .dates p,#dna-yule .same p{font-size:14px}
+
+}
+@media(max-width:540px){#dna-yule .opening p{font-size:21px}
+#dna-yule .tools button{padding:7px 8px}
+}
+@media print{#dna-yule{background:#fff;font-size:12pt}
+#dna-yule .tools,#dna-yule dialog{display:none!important}
+#dna-yule h2{break-after:avoid}
+#dna-yule .card,#dna-yule .cut,#dna-yule blockquote{break-inside:avoid}
+#dna-yule figcaption{font-size:10pt}
+}
+
+#dna-yule{background:transparent}
+#dna-yule h2{font-family:Georgia,serif}
+#dna-yule .chapter .card{padding:0}
+#dna-yule .paper img{position:static}
+#dna-yule .card{background:transparent;box-shadow:none;border:0;border-radius:0;display:block;overflow:visible}
