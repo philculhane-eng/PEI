@@ -16,7 +16,7 @@ function homepageCard(){
  if(selected)try{sessionStorage.setItem('pei-homepage-card',selected.key);}catch{}
  return selected;
 }
-function collection(){const s=catalogue.stats;const hero=homepageCard();document.querySelector('#main').innerHTML=`<section class="hero"><div><div class="eyebrow">Prince Edward Island, one card at a time</div><h1>A small island.<br>A thousand stories.</h1><p>Explore the places, people and everyday moments of Prince Edward Island through the postcards they left behind.</p><div class="stats"><div><strong>${s.records.toLocaleString()}</strong><span>Catalogue records</span></div><div><strong>${s.places}</strong><span>Places represented</span></div></div></div><figure class="hero-image"><a href="${cardURL(hero)}"><img src="${U(hero.front[0].url)}" alt="${esc(hero.title)}"></a><figcaption><span>${esc(hero.title)}</span><a href="${cardURL(hero)}">No. ${esc(hero.id)} ↗</a></figcaption></figure></section><section id="browse" aria-label="Browse the collection"><div class="collection-head"><h2>Explore the collection</h2><span><a href="${U('places/')}">Browse by place →</a></span></div><form id="filters"><div class="filters"><div class="field search-field"><label for="search">Search the collection</label><input id="search" type="search" maxlength="200" aria-describedby="card-search-tip" placeholder="Name, place, message or card number…" autocomplete="off"></div><div class="field"><label for="town">Town or place</label><select id="town">${options('location','All places')}</select></div><div class="field"><label for="topic">Subject</label><select id="topic"><option value="">All subjects</option>${[...new Set(catalogue.cards.flatMap(c=>c.tags))].sort().map(t=>`<option>${esc(t)}</option>`).join('')}</select></div><div class="field publisher-filter"><label for="publisher">Publisher</label><select id="publisher">${options('publisher','All publishers')}</select></div></div><p class="card-search-tip" id="card-search-tip">Search captions, messages, addresses, senders, postmarks and notes. Use quotation marks for a phrase or # for a card number.</p><div class="topics">${['Ferries','Lighthouses','Railways','First Nations','Fox Industry','Greetings'].map(t=>`<button type="button" class="chip" data-topic="${esc(t)}">${esc(t)}</button>`).join('')}</div><div class="toolbar"><div><span id="result-count" role="status" aria-live="polite"></span> <button type="button" class="text-button" id="clear">Clear filters</button></div><label>Sort <select id="sort"><option value="newest">Card number: highest first</option><option value="oldest">Card number: lowest first</option><option value="title">Title: A–Z</option></select></label></div></form><p id="matching-stories" hidden></p><div id="grid" class="grid"></div><div class="pagination"><button class="button secondary" id="prev">← Previous</button><span id="page-label"></span><button class="button secondary" id="next">Next →</button></div></section>`;
+function collection(){const s=catalogue.stats;const hero=homepageCard();document.querySelector('#main').innerHTML=`<section class="hero"><div><div class="eyebrow">Prince Edward Island, one card at a time</div><h1>A small island.<br>A thousand stories.</h1><p>Explore the places, people and everyday moments of Prince Edward Island through the postcards they left behind.</p><div class="stats"><div><strong>${s.records.toLocaleString()}</strong><span>Catalogue records</span></div><div><strong>${s.places}</strong><span>Places represented</span></div></div></div><figure class="hero-image"><a href="${cardURL(hero)}"><img src="${U(hero.front[0].url)}" alt="${esc(hero.title)}"></a><figcaption><span>${esc(hero.title)}</span><a href="${cardURL(hero)}">No. ${esc(hero.id)} ↗</a></figcaption></figure></section><section id="browse" aria-label="Browse the collection"><div class="collection-head"><h2>Explore the collection</h2><span><a href="${U('places/')}">Browse by place →</a></span></div><form id="filters"><div class="filters"><div class="field search-field"><label for="search">Search the collection</label><input id="search" type="search" maxlength="200" aria-describedby="card-search-tip" placeholder="Name, place, message or card number…" autocomplete="off"></div><div class="field"><label for="town">Town or place</label><select id="town">${options('location','All places')}</select></div><div class="field"><label for="topic">Subject</label><select id="topic"><option value="">All subjects</option>${[...new Set(catalogue.cards.flatMap(c=>c.tags))].sort().map(t=>`<option>${esc(t)}</option>`).join('')}</select></div><div class="field publisher-filter"><label for="publisher">Publisher</label><select id="publisher">${options('publisher','All publishers')}</select></div></div><p class="card-search-tip" id="card-search-tip">Search postcards and stories together. Use quotation marks for an exact phrase or # for a card number. Filters apply to postcards.</p><div class="topics">${['Ferries','Lighthouses','Railways','First Nations','Fox Industry','Greetings'].map(t=>`<button type="button" class="chip" data-topic="${esc(t)}">${esc(t)}</button>`).join('')}</div><div class="toolbar"><div><span id="result-count" role="status" aria-live="polite"></span> <button type="button" class="text-button" id="clear">Clear filters</button></div><label>Sort <select id="sort"><option value="newest">Card number: highest first</option><option value="oldest">Card number: lowest first</option><option value="title">Title: A–Z</option></select></label></div></form><aside class="cross-results" id="matching-stories" aria-live="polite" hidden></aside><div id="grid" class="grid"></div><div class="pagination"><button class="button secondary" id="prev">← Previous</button><span id="page-label"></span><button class="button secondary" id="next">Next →</button></div></section>`;
  for(const id of ['search','town','topic','publisher','sort']){const e=document.getElementById(id);e.value=params.get(id==='search'?'q':id)||e.value;e.addEventListener(id==='search'?'input':'change',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(()=>{page=1;applyFilters();},id==='search'?120:0);});}
  document.getElementById('filters').onsubmit=e=>{e.preventDefault();clearTimeout(searchTimer);page=1;applyFilters();};document.querySelectorAll('[data-topic]').forEach(b=>b.onclick=()=>{const t=document.getElementById('topic');t.value=t.value===b.dataset.topic?'':b.dataset.topic;page=1;applyFilters();});document.getElementById('clear').onclick=()=>{['search','town','topic','publisher'].forEach(i=>document.getElementById(i).value='');page=1;applyFilters();};document.getElementById('prev').onclick=()=>{page--;renderResults();document.getElementById('browse').scrollIntoView();};document.getElementById('next').onclick=()=>{page++;renderResults();document.getElementById('browse').scrollIntoView();};page=Math.max(1,Number(params.get('page'))||1);applyFilters();}
 // Collection text is curated in Recollector. Quoted phrases stay within a field.
@@ -87,24 +87,96 @@ function evidence(c){
  return '<p class="hit"><span>'+esc(label)+'</span>'+(left?'…':'')+esc(s.slice(left,a))+
   '<mark>'+esc(s.slice(a,b))+'</mark>'+esc(s.slice(b,right))+(right<s.length?'…':'')+'</p>';
 }
-let storyBodies;
-async function storyResults(q) {
- const holder=document.getElementById('matching-stories');
- holder.replaceChildren();holder.hidden=true;
- if(!q.raw||!q.parts.length)return;
- const url=new URL(U('stories/'));url.searchParams.set('q',q.raw);
- const link=document.createElement('a');link.href=url.href;
+ // Leave a space per punctuation character and preserve line breaks. This keeps
+ // offsets in the original passage and prevents phrase matches across paragraphs.
+ const foldStory=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}\n]/gu,' ');
+ function storyQuery(raw){
+  const id=/^#?\d{1,4}$/.test(raw)?raw.replace('#','').padStart(4,'0'):null;
+  const onlyId=Boolean(id&&raw.startsWith('#'));
+  const groups=[];
+  // Only letters, digits and spaces enter a pattern. Use word starts so that
+  // Porter never matches reporter. Require full words inside quotation marks.
+  for(const m of raw.matchAll(/["“]([^"”]*)["”]?|[^\s"“”]+/gu)){
+   const words=foldStory(m[1]??m[0]).trim().split(/\s+/).filter(Boolean);
+   if(m[1]!==undefined){if(words.length)groups.push({words,exact:true});}
+   else for(const word of words)groups.push({words:[word],exact:/^\d+$/.test(word)});
+  }
+  const pattern=(words,exact)=>new RegExp('(?:^|[ \\n])('+words.join(' +')+')'+(exact?'(?=[ \\n]|$)':''));
+  const terms=groups.map(({words,exact},i)=>pattern(words,exact||i<groups.length-1));
+  const phrase=terms.length?pattern(groups.flatMap(g=>g.words),true):null;
+  return {id,onlyId,terms,phrase};
+ }
+ function matchStory(c,q){
+  if(!q)return {c,rank:0};
+  if(q.id&&c.ids.includes(q.id))return {c,rank:0};
+  if(q.onlyId||!q.terms.length)return null;
+  if(!q.terms.every(t=>t.test(c.meta)||t.test(c.body)))return null;
+  const exact=q.phrase.exec(c.body);
+  const rank=q.phrase.test(c.title)?1:exact||q.phrase.test(c.meta)?2:3;
+  const hit=exact||q.terms.map(t=>t.exec(c.body)).filter(Boolean).sort((a,b)=>b[1].length-a[1].length)[0];
+  return {c,rank,hit};
+ }
+
+// Both entry points use the same two indexes. Keep the other index lazy.
+let storyBodies,cardBodies;
+const latestQuery=new WeakMap();
+function cardIndexForSearch(){
+ if(!cardBodies)cardBodies=loadData('catalogue').then(({cards})=>{
+  cards.forEach(indexCard);
+  return cards.sort((a,b)=>b.id.localeCompare(a.id));
+ }).catch(err=>{cardBodies=null;throw err;});
+ return cardBodies;
+}
+function storyIndexForSearch(){
+ if(!storyBodies)storyBodies=loadData('story-text').then(text=>stories.map(s=>{
+  const ids=s.cardIds||[], title=s.title.replace(/^PEI’s Greatest Postcards [–—-] #\d+ [–—-] /,'');
+  return {s,ids,title:foldStory(title),body:foldStory(text[s.slug]||''),
+   meta:foldStory([s.title,s.summary,...ids,...(s.topicLabels||s.topics||[])].join(' '))};
+ })).catch(err=>{storyBodies=null;throw err;});
+ return storyBodies;
+}
+function matchedStories(index,raw){
+ const q=storyQuery(raw);
+ return index.map(c=>matchStory(c,q)).filter(Boolean)
+  .sort((a,b)=>a.rank-b.rank||b.c.s.updated.localeCompare(a.c.s.updated)||a.c.s.title.localeCompare(b.c.s.title))
+  .map(({c})=>({href:U('stories/'+c.s.slug+'/'),title:c.s.title}));
+}
+function matchedCards(index,raw){
+ const q=parseSearch(raw);
+ return index.filter(c=>matchesCard(c,q)).sort((a,b)=>Number(b.id===q.id)-Number(a.id===q.id))
+  .map(c=>({href:cardURL(c),title:'No. '+c.id+' · '+c.title}));
+}
+async function otherResults(holder,raw,kind){
+ const cards=kind==='card';
+ document.body.classList.toggle('searching',!!raw);
+ if(latestQuery.get(holder)===raw)return;
+ latestQuery.set(holder,raw);
+ holder.hidden=true;holder.replaceChildren();
+ if(!raw||!parseSearch(raw).parts.length)return;
+ const url=new URL(U(cards?'':'stories/'));url.searchParams.set('q',raw);
+ if(cards)url.hash='browse';
+ const link=(href,title)=>{
+  const a=document.createElement('a');a.href=href;a.textContent=title;return a;
+ };
  try{
-  if(!storyBodies)storyBodies=loadData('story-text').then(data=>stories.map(s=>({
-   ids:s.cardIds,body:[s.title,s.summary,...(s.topics||[]),data[s.slug]||''].map(foldText).join('\n')
-  })));
-  const index=await storyBodies;
-  const count=index.filter(s=>(q.id&&s.ids.includes(q.id))||(!q.onlyId&&q.parts.every(t=>containsText(s.body,t)))).length;
-  if(!count)return;
-  link.textContent='Search the stories for “'+q.raw+'” →';
- }catch{storyBodies=undefined;link.textContent='Search the stories →';}
- if(activeSearch!==q)return;
- holder.append(link);holder.hidden=false;
+  const index=await (cards?cardIndexForSearch():storyIndexForSearch());
+  if(latestQuery.get(holder)!==raw)return;
+  const results=cards?matchedCards(index,raw):matchedStories(index,raw);
+  if(!results.length)return;
+  const label=document.createElement('strong'),list=document.createElement('ul');
+  const noun=cards?(results.length===1?'postcard':'postcards'):(results.length===1?'story':'stories');
+  label.textContent=results.length.toLocaleString()+' matching '+noun;
+  for(const item of results.slice(0,3)){
+   const li=document.createElement('li');li.append(link(item.href,item.title));list.append(li);
+  }
+  holder.append(label,list);
+  if(results.length>3)holder.append(link(url.href,'View all matching '+noun+' →'));
+ }catch{
+  if(latestQuery.get(holder)!==raw)return;
+  latestQuery.delete(holder);
+  holder.append(link(url.href,'Search '+(cards?'postcards':'stories')+' →'));
+ }
+ holder.hidden=false;
 }
 function applyFilters(){
  const val=id=>document.getElementById(id).value;
@@ -117,7 +189,7 @@ function applyFilters(){
   return sort==='title'?a.title.localeCompare(b.title):sort==='oldest'?a.id.localeCompare(b.id):b.id.localeCompare(a.id);
  });
  document.querySelectorAll('[data-topic]').forEach(b=>b.classList.toggle('active',b.dataset.topic===topic));
- renderResults();storyResults(q);
+ renderResults();otherResults(document.getElementById('matching-stories'),q.raw,'story');
 }
 function renderResults(){const count=filtered.length;const pages=Math.max(1,Math.ceil(count/36));page=Math.min(pages,Math.max(1,page));document.getElementById('result-count').textContent=`${count.toLocaleString()} ${count===1?'record':'records'}`;document.getElementById('grid').innerHTML=count?filtered.slice((page-1)*36,page*36).map(tile).join(''):'<div class="empty"><h3>No postcards found</h3><p>Try another word or clear the filters.</p></div>';document.getElementById('page-label').textContent=`${page} / ${pages}`;document.getElementById('prev').disabled=page<=1;document.getElementById('next').disabled=page>=pages;const p=new URLSearchParams();for(const id of ['search','town','topic','publisher','sort']){const v=document.getElementById(id).value;if(v&&!(id==='sort'&&v==='newest'))p.set(id==='search'?'q':id,v);}if(page>1)p.set('page',page);history.replaceState(null,'',location.pathname+(p.size?'?'+p:''));}
 function relatedCardLinks(card, cards) {

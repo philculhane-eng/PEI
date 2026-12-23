@@ -176,3 +176,16 @@ header.souris-header {padding-block:17px}
 .postcard .hit mark{color:inherit;background:#f5e0a2}
 #matching-stories,.other-search{margin:0 0 18px;color:var(--ink)}
 .details-list dd{overflow-wrap:anywhere}
+
+/* Show matching titles in place of unrelated recommendations while searching. */
+.searching .story-teasers { display:none }
+.cross-results:not([hidden]) {
+  display:block; padding:14px 18px; margin:12px 0 22px;
+  color:var(--ink); background:var(--green); border-left:3px solid var(--accent);
+  font:normal 16px/1.5 system-ui,sans-serif; overflow-wrap:anywhere;
+}
+.cross-results strong { font-size:14px }
+.cross-results ul { padding:0; margin:3px 0; list-style:none }
+.cross-results li + li { margin-top:8px }
+.cross-results a { text-decoration-thickness:1px }
+.cross-results a:hover { color:var(--accent) }

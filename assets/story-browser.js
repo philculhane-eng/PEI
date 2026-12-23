@@ -5,23 +5,21 @@
  const el=id=>host.querySelector('#'+id);
  const grid=el('stories-results'),search=el('story-search'),order=el('story-order');
  const panel=el('stories-topic-panel'),toggle=el('stories-filter-toggle'),notice=el('stories-search-notice');
- const cardsLink=document.createElement('p');
- cardsLink.className='other-search';cardsLink.hidden=true;notice.after(cardsLink);
+ const cardsLink=document.createElement('aside');
+ cardsLink.className='cross-results';cardsLink.setAttribute('aria-live','polite');cardsLink.hidden=true;
+ host.querySelector('.stories-search-row').after(cardsLink);
  const buttons=[...host.querySelectorAll('[data-story-topic]')];
  const valid=new Set(buttons.map(b=>b.dataset.storyTopic));
  let topic='all',limit=6,expanded=false,state='idle';
 
- // Leave a space per punctuation character and preserve line breaks. This keeps
- // offsets in the original passage and prevents phrase matches across paragraphs.
- const fold=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}\n]/gu,' ');
  const cards=[...grid.querySelectorAll('.story-card')].map(node=>{
   const d=node.dataset,summary=node.querySelector('.story-summary');
   const passage=document.createElement('p');
   passage.className='story-passage';
   passage.hidden=true;
   summary.after(passage);
-  return {node,d,summary,passage,ids:d.cards.split(' '),title:fold(d.title),
-          meta:fold(d.search),text:'',body:''};
+  return {node,d,summary,passage,ids:d.cards.split(' '),title:foldStory(d.title),
+          meta:foldStory(d.search),text:'',body:''};
  });
 
  async function loadText(){
@@ -34,39 +32,13 @@
    if(!cards.every(c=>typeof data[c.d.storySlug]==='string'))throw new Error('Incomplete story text');
    for(const c of cards){
     c.text=data[c.d.storySlug].normalize('NFC');
-    c.body=fold(c.text);
+    c.body=foldStory(c.text);
    }
    state='ready';
   }catch{ state='error'; }
   if(search.value.trim())render();
  }
 
- function query(raw){
-  const id=/^#?\d{1,4}$/.test(raw)?raw.replace('#','').padStart(4,'0'):null;
-  const onlyId=Boolean(id&&raw.startsWith('#'));
-  const groups=[];
-  // Only letters, digits and spaces enter a pattern. Use word starts so that
-  // Porter never matches reporter. Require full words inside quotation marks.
-  for(const m of raw.matchAll(/["“]([^"”]*)["”]?|[^\s"“”]+/gu)){
-   const words=fold(m[1]??m[0]).trim().split(/\s+/).filter(Boolean);
-   if(m[1]!==undefined){if(words.length)groups.push({words,exact:true});}
-   else for(const word of words)groups.push({words:[word],exact:/^\d+$/.test(word)});
-  }
-  const pattern=(words,exact)=>new RegExp('(?:^|[ \\n])('+words.join(' +')+')'+(exact?'(?=[ \\n]|$)':''));
-  const terms=groups.map(({words,exact},i)=>pattern(words,exact||i<groups.length-1));
-  const phrase=terms.length?pattern(groups.flatMap(g=>g.words),true):null;
-  return {id,onlyId,terms,phrase};
- }
- function match(c,q){
-  if(!q)return {c,rank:0};
-  if(q.id&&c.ids.includes(q.id))return {c,rank:0};
-  if(q.onlyId||!q.terms.length)return null;
-  if(!q.terms.every(t=>t.test(c.meta)||t.test(c.body)))return null;
-  const exact=q.phrase.exec(c.body);
-  const rank=q.phrase.test(c.title)?1:exact||q.phrase.test(c.meta)?2:3;
-  const hit=exact||q.terms.map(t=>t.exec(c.body)).filter(Boolean).sort((a,b)=>b[1].length-a[1].length)[0];
-  return {c,rank,hit};
- }
  function showPassage({c,hit}){
   c.summary.hidden=Boolean(hit);
   c.passage.hidden=!hit;
@@ -100,9 +72,9 @@
  function render(){
   const raw=search.value.trim();
   if(raw&&state==='idle')loadText();
-  const q=raw?query(raw):null;
+  const q=raw?storyQuery(raw):null;
   const waiting=raw&&state==='loading';
-  const found=cards.filter(c=>topic==='all'||c.d.topics.split(' ').includes(topic)).map(c=>match(c,q)).filter(Boolean);
+  const found=cards.filter(c=>topic==='all'||c.d.topics.split(' ').includes(topic)).map(c=>matchStory(c,q)).filter(Boolean);
   found.sort((x,y)=>{
    const a=x.c.d,b=y.c.d;
    if(order.value==='title')return a.title.localeCompare(b.title);
@@ -125,7 +97,7 @@
   }
   buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.storyTopic===topic)));
   const active=buttons.find(b=>b.dataset.storyTopic===topic);
-  const label=topic==='all'?(q?'Search results':'Recently added & updated'):active.querySelector('.topic-name').childNodes[0].textContent.trim();
+  const label=topic==='all'?(q?'Matching stories':'Recently added & updated'):active.querySelector('.topic-name').childNodes[0].textContent.trim();
   toggle.hidden=!q;
   el('stories-browse-title').hidden=Boolean(q);
   panel.hidden=Boolean(q&&!expanded);
@@ -133,12 +105,7 @@
   toggle.textContent=expanded?'Hide subjects':'Filter by subject';
   el('stories-result-title').textContent=label;
   el('stories-result-count').textContent=waiting?'Searching stories…':Math.min(limit,found.length)+' of '+found.length+(found.length===1?' story':' stories');
-  cardsLink.hidden=!raw;
-  if(raw){
-   const a=document.createElement('a'),url=new URL('../',location.href);
-   url.searchParams.set('q',raw);url.hash='browse';a.href=url.href;
-   a.textContent='Search the postcard catalogue for “'+raw+'” →';cardsLink.replaceChildren(a);
-  }
+  otherResults(cardsLink,raw,'card');
   notice.hidden=!raw||state!=='error';
   if(!notice.hidden)notice.textContent='Full text couldn’t load. Searching titles, summaries, subjects and card numbers. Reload to try again.';
   el('stories-empty').hidden=Boolean(waiting||found.length);
