@@ -1,0 +1,18 @@
+/* Keep the printed closing legible without cutting the scan. */
+.story .prose > p:first-child {font-style:italic;font-size:1.18em;line-height:1.48}
+.story .prose figure a:has(img) {display:block}
+.story .prose figure img {width:100%;max-height:none;margin:0}
+.story .prose figure figcaption {margin:.72em auto 0}
+.story .prose figure:has(img[src$="4734-front-1.avif"]) > div {overflow:hidden;aspect-ratio:3.05}
+.story .prose figure:has(img[src$="4734-front-1.avif"]) > div img {width:162%;max-width:none;transform:translate(-34%,-63%)}
+.story .prose figure:has(img[src$="4734-oronhyatekha.jpg"]),
+.story .prose figure:has(img[src$="2107-back-1.avif"]) {max-width:490px;margin-inline:auto}
+.story .prose figure:has(img[src$="4734-examiner-headline.png"]) > div {display:grid;grid-template-columns:4fr 6fr;gap:2%;align-items:center}
+.story .prose figure:has(img[src$="4734-examiner-headline.png"]) > div a {min-width:0}
+.story .prose > p:last-of-type {font-size:1.35em;color:var(--accent);font-style:italic}
+.story .prose > div:last-child {margin-top:2.3em;border-top:1px solid var(--line);font:16px/1.6 Arial,sans-serif}
+.story .prose > div:last-child h2 {font:600 16px Arial,sans-serif;letter-spacing:.065em;text-transform:uppercase}
+@media(max-width:650px) {
+ .story .prose figure:has(img[src$="4734-examiner-headline.png"]) > div {display:block}
+ .story .prose figure:has(img[src$="4734-examiner-headline.png"]) > div a:first-child {max-width:65%;margin:0 auto 20px}
+}
