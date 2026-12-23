@@ -31,3 +31,33 @@
     gap: 1.25rem;
   }
 }
+
+/* No. 4724 — retain the proportions of the message and the newspaper notice. */
+#ferry-dorothy { scroll-margin-top: 1.5rem; }
+.prose > figure:has(img[src*="4724-"]) { max-width: 42rem; }
+.prose figure img[src*="4724-"] { aspect-ratio: auto; max-height: none; }
+#ferry-4724-back, #ferry-4724-census {
+  border-top: 1px solid var(--line);
+  padding: .85rem 0;
+}
+#ferry-4724-census { border-bottom: 1px solid var(--line); }
+.prose details[id^="ferry-4724-"] summary {
+  cursor: pointer;
+  color: var(--accent);
+  font: 600 1.07rem/1.5 Arial, sans-serif;
+}
+.prose details[id^="ferry-4724-"][open] summary { margin-bottom: 1rem; }
+.prose details[id^="ferry-4724-"] figure { max-width: 46rem; margin: 1.5rem auto; }
+.prose details[id^="ferry-4724-"] a { overflow-wrap: anywhere; }
+/* Focus on the two households. Each image links to the complete census sheet. */
+#ferry-4724-page-10, #ferry-4724-page-14 { position: relative; overflow: hidden; }
+#ferry-4724-page-10 { aspect-ratio: 1210/305; }
+#ferry-4724-page-14 { aspect-ratio: 1210/150; }
+.prose div[id^="ferry-4724-page-"] img {
+  position: absolute;
+  width: 313.64%;
+  max-width: none;
+  left: -14.05%;
+}
+#ferry-4724-page-10 img { top: -347%; }
+#ferry-4724-page-14 img { top: -913%; }
