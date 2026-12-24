@@ -8,3 +8,10 @@
 #church-stone th,#church-stone td{text-align:left;vertical-align:top;padding:12px 10px;border-bottom:1px solid var(--line)}
 #church-stone th{background:#eee8dc}
 @media(max-width:600px){#church-stone [id^="church-stone-pair-"]{grid-template-columns:1fr}#church-stone [id^="church-stone-pair-"] img{height:auto;max-height:470px}#church-stone table{table-layout:fixed;font-size:12px}#church-stone th,#church-stone td{padding:10px 6px;overflow-wrap:anywhere}}
+
+#church-stone-charlottetown {scroll-margin-top:26px}
+#church-stone-station-detail > div {overflow:hidden;aspect-ratio:470/215}
+#church-stone-station-detail a:has(img) {display:block;outline-offset:-4px}
+/* Show the corner at (665,340) on the unaltered 1654 × 1025 scan. */
+#church-stone #church-stone-station-detail img {width:351.914894%;max-width:none;max-height:none;height:auto;margin:0;transform:translate(-40.205563%,-33.170732%)}
+#church-stone-station-detail{max-width:680px;margin-inline:auto}
