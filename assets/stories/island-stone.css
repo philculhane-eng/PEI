@@ -15,3 +15,24 @@
 /* Show the corner at (665,340) on the unaltered 1654 × 1025 scan. */
 #church-stone #church-stone-station-detail img {width:351.914894%;max-width:none;max-height:none;height:auto;margin:0;transform:translate(-40.205563%,-33.170732%)}
 #church-stone-station-detail{max-width:680px;margin-inline:auto}
+
+#church-stone h2[id]{scroll-margin-top:25px}
+#church-stone [id^="church-stone-zoom-"] > div {overflow:hidden}
+#church-stone [id^="church-stone-zoom-"] a:has(img) {display:block;outline-offset:-4px}
+#church-stone #church-stone-pair-bank figure img{height:auto}
+#church-stone #church-stone-pair-halls figure img{height:auto}
+#church-stone-zoom-1274{max-width:445px;margin-inline:auto}
+@media(min-width:601px){
+ #church-stone #church-stone-pair-bank{grid-template-columns:1fr 1.267fr}
+ #church-stone #church-stone-pair-zion{grid-template-columns:1fr 2.52fr}
+ #church-stone #church-stone-pair-zion img{height:auto}
+}
+
+#church-stone #church-stone-zoom-1274 > div{aspect-ratio:492/417}
+#church-stone #church-stone-zoom-1274 > div a img{width:337.1951220%;max-width:none;max-height:none;height:auto;margin:0;transform:translate(-0.0000000%,-9.7142857%)}
+
+#church-stone #church-stone-zoom-1710 > div{aspect-ratio:405/406}
+#church-stone #church-stone-zoom-1710 > div a img{width:404.6913580%;max-width:none;max-height:none;height:auto;margin:0;transform:translate(-36.3636364%,-48.4251969%)}
+
+#church-stone #church-stone-zoom-plate > div{aspect-ratio:877/694}
+#church-stone #church-stone-zoom-plate > div a img{width:122.5769669%;max-width:none;max-height:none;height:auto;margin:0;transform:translate(-7.9069767%,-29.0555556%)}
