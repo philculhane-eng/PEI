@@ -9,6 +9,7 @@
   const zoom = document.createElement('button');
   const close = document.createElement('button');
   const full = new Image();
+  full.alt = '';
   close.textContent = 'Close';
   bar.append(title, zoom, close);
   viewer.append(bar, full);
