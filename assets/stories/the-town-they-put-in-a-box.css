@@ -203,3 +203,22 @@ body[data-story="the-town-they-put-in-a-box"] .story>h1{font:400 clamp(40px,6.2v
 #dna-book #dna-photo-120{aspect-ratio:1661000/1039000}
 #dna-book #dna-photo-121{aspect-ratio:1646000/1057000}
 #dna-book #dna-photo-122{aspect-ratio:1651000/1061000}
+
+#dna-book #dna-photo-123{aspect-ratio:1621000/1034000}
+#dna-book #dna-photo-124{aspect-ratio:1409300/505758}
+#dna-book #dna-photo-124 img{position:absolute;width:117.6470588%;left:-17.6470588%;top:-82.2784810%;max-height:none;max-width:none}
+#dna-book #dna-photo-125{aspect-ratio:1072000/1666000}
+#dna-book #dna-photo-126{aspect-ratio:837672/789327}
+#dna-book #dna-photo-126 img{position:absolute;width:199.6007984%;left:0.0000000%;top:-21.5739484%;max-height:none;max-width:none}
+#dna-book #dna-photo-127{aspect-ratio:1042000/1648000}
+#dna-book #dna-photo-128{aspect-ratio:1651000/1061000}
+#dna-book #dna-photo-129{aspect-ratio:1627000/1054000}
+#dna-book #dna-photo-130{aspect-ratio:1625000/1058000}
+#dna-book #dna-photo-131{aspect-ratio:1621000/1034000}
+#dna-book #dna-photo-132{aspect-ratio:1072000/1666000}
+#dna-book #dna-photo-133{aspect-ratio:1627000/1054000}
+#dna-book #dna-tale>div#dna-n1-bear{max-width:436px}
+#dna-book #dna-n1-bear img{transform:rotate(180deg)}
+#dna-book #dna-tale>div#dna-n1-entry{max-width:660px}
+#dna-book #dna-tale>div#dna-n1-surf{max-width:732px}
+@media(min-width:691px){#dna-book #dna-tale>div#dna-n2-fish{grid-template-columns:3fr 5fr;max-width:920px}}
