@@ -1,0 +1,209 @@
+body[data-story="from-government-house-to-g3my"] .story{max-width:1090px;width:100%}
+body[data-story="from-government-house-to-g3my"] .story>.eyebrow,body[data-story="from-government-house-to-g3my"] .story>h1{text-align:center;margin-inline:auto;text-wrap:balance}
+body[data-story="from-government-house-to-g3my"] .story>h1{font:400 clamp(40px,6.2vw,76px)/1.08 Georgia,serif;max-width:none;letter-spacing:-.042em;margin-block:12px 18px}
+#dna-book{--ink:#203c39;--red:#873729;--soft:#455852;--edge:#c6c8bb;--paper:#fbf8ef;--book:Georgia,'Times New Roman',serif;--sans:-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;font:20px/1.55 var(--book);color:var(--ink)}
+#dna-book *{box-sizing:border-box}
+#dna-book [id]{scroll-margin-top:106px}
+#dna-book p,#dna-book h2,#dna-book blockquote,#dna-book [id^=dna-ledger],#dna-book details,#story-cards{max-width:748px;margin:1em auto}
+#dna-book p{color:#1c302f;font:clamp(21px,2.1vw,24px)/1.54 var(--book);text-wrap:pretty}
+#dna-book h2{font:400 clamp(34px,4vw,46px)/1.1 var(--book);letter-spacing:-.036em;margin:1.56em auto .55em;text-wrap:balance;color:var(--ink)}
+#dna-book #dna-tale>p:first-of-type:first-letter{float:left;font-size:3.6em;line-height:.8;margin:7px 7px 0 0;color:var(--red)}
+#dna-book blockquote{font:italic clamp(24px,2.6vw,30px)/1.35 var(--book);padding:4px 0 4px 20px;border-left:3px solid var(--red);background:transparent;color:var(--ink)}
+#dna-book a{color:#005a61;text-underline-offset:3px;text-decoration-thickness:1px;overflow-wrap:anywhere}
+#dna-book a:hover,#dna-book summary:hover{color:var(--red)}
+#dna-book a[href^="../../cards/"]{font:650 .88em/1.32 var(--sans);font-variant-numeric:tabular-nums}
+#dna-book a[href^="#dna-note-"]{font:600 12px var(--sans);vertical-align:super;color:var(--red);padding-inline:3px;text-decoration:none}
+#dna-book #dna-tale>div:not([id^=dna-ledger]){display:grid;gap:24px;margin:36px auto;align-items:start;max-width:1030px}
+#dna-book #dna-tale>div[id^=dna-n1]{max-width:834px}
+#dna-book #dna-tale>div[id^=dna-n2]{grid-template-columns:repeat(2,minmax(0,1fr))}
+#dna-book #dna-tale>div[id^=dna-n3]{grid-template-columns:repeat(3,minmax(0,1fr))}
+#dna-book figure{margin:0;width:auto;max-width:none;min-width:0}
+#dna-book a[id^=dna-photo]{position:relative;overflow:hidden;display:block;width:100%;padding:0;line-height:0;cursor:zoom-in;box-shadow:0 2px 4px #14242212,0 8px 19px #1d342c10}
+#dna-book img{display:block;width:100%;max-width:none;height:auto;max-height:none;object-fit:fill;margin:0;padding:0;border:none;border-radius:0}
+#dna-book figcaption{font:16px/1.42 var(--sans);color:var(--soft);margin:11px auto 0;text-wrap:pretty;overflow-wrap:anywhere;text-align:left}
+#dna-book [id^=dna-n1] figcaption{text-align:center}
+#dna-book [id^=dna-ledger]{padding:20px;background:#ecebe1;font:17px var(--sans);font-variant-numeric:tabular-nums}
+#dna-book h3{font:25px var(--book);margin:0 0 12px}
+#dna-book table{border-collapse:collapse;border:0;margin:0;width:100%}
+#dna-book td{padding:8px 0;border:0;border-top:1px solid var(--edge)}
+#dna-book td+td{text-align:right}
+#dna-book tr:last-child{font-weight:700}
+#dna-book details{font:17px/1.5 var(--sans);padding:17px 0;border-top:1px solid var(--edge);margin:0 auto}
+#dna-book summary{font:600 18px/1.48 var(--sans);color:var(--red);cursor:pointer}
+#dna-book details[open] summary{margin-bottom:17px}
+#dna-book #dna-nav{margin:0 auto 26px;border-top:none;border-bottom:1px solid var(--edge);padding-top:0}
+#dna-book #dna-nav summary{text-align:center;font:600 16px/1.46 var(--sans)}
+#dna-book #dna-nav div{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
+#dna-book #dna-album[open]{max-width:1030px}
+#dna-book #dna-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(192px,45%),1fr));gap:22px 16px;align-items:start}
+#dna-book #dna-grid figcaption{font-size:14px}
+#dna-book #dna-grid a[id^=dna-photo]{aspect-ratio:1.55}
+#dna-book #dna-grid img{height:100%;object-fit:contain}
+#dna-book details p,#dna-book li{font:17px/1.56 var(--sans);overflow-wrap:anywhere}
+#dna-book li{margin-block:14px}
+#dna-book ol{padding-left:25px}
+#dna-book li:target{background:#f2e6cb}
+#dna-book dialog{width:min(97vw,1850px);max-width:none;height:96vh;height:96dvh;max-height:none;border:0;margin:auto;background:var(--paper);color:var(--ink);padding:10px}
+#dna-book dialog[open]{display:flex;flex-direction:column}
+#dna-book dialog::backdrop{background:#0e1e1cef}
+#dna-book .controls{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font:16px/1.25 var(--sans);margin-bottom:9px}
+#dna-book .controls span{margin-right:auto}
+#dna-book .controls button{border:1px solid #b2b8ad;border-radius:4px;font:inherit;color:var(--ink);padding:8px 12px;background:transparent;cursor:pointer;min-height:42px}
+#dna-book .controls button:last-child{background:var(--ink);color:white}
+#dna-book .stage{overflow:auto;flex:1;overscroll-behavior:contain;background:#eae8df}
+#dna-book .stage img{width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+#dna-book .stage.large img{width:max(145%,var(--w));height:auto;cursor:zoom-out}
+#dna-book :focus-visible{outline:3px solid #ae5d2e;outline-offset:3px}
+@media(max-width:690px){
+ #dna-book #dna-tale>div:not([id^=dna-ledger]){grid-template-columns:1fr;gap:25px;margin:28px auto}
+ #dna-book #dna-nav div{grid-template-columns:1fr}
+ #dna-book #dna-grid{gap:20px 11px}
+ #dna-book .controls{gap:5px;justify-content:space-between;font-size:15px}
+ #dna-book .controls span{flex:1 0 100%;margin-block:2px}
+ #dna-book .controls button{flex:auto;padding:7px 6px}
+ #dna-book figcaption{font-size:15px}
+ #dna-book [id^=dna-ledger]{padding:14px;font-size:16px}
+}
+#dna-book #dna-tale>div[id^=dna-n1]:has(a[href="../../cards/4790/#back"]){max-width:460px}
+#dna-book #dna-tale>div[id^=dna-n1]:has(a[href="../../cards/3172/"]){max-width:826px}
+#dna-book #dna-tale>div[id^=dna-n1]:has(a img[alt^="Detail of postcard 3172"]){max-width:510px}
+#dna-book #dna-tale>div[id^=dna-n1]:has(a img[alt^="Detail of postcard 4853"]){max-width:480px}
+#dna-book #dna-tale>div[id^=dna-n1]:has(a img[alt^="Detail of postcard 4073"]){max-width:680px}
+#dna-book #dna-tale>div[id^=dna-n1]:has(a img[alt^="Detail of postcard 4863"]){max-width:566px}
+#dna-book #dna-photo-1{aspect-ratio:1686000/1063000}
+#dna-book #dna-photo-2{aspect-ratio:1688000/1064000}
+#dna-book #dna-photo-3{aspect-ratio:1651000/1059000}
+#dna-book #dna-photo-4{aspect-ratio:1652000/1057000}
+#dna-book #dna-photo-5{aspect-ratio:1682000/1001000}
+#dna-book #dna-photo-6{aspect-ratio:1648360/215215}
+#dna-book #dna-photo-6 img{position:absolute;width:102.0408163%;left:-1.2244898%;top:-13.0232558%;max-height:none;max-width:none}
+#dna-book #dna-photo-7{aspect-ratio:523102/116116}
+#dna-book #dna-photo-7 img{position:absolute;width:321.5434084%;left:-118.6495177%;top:-759.4827586%;max-height:none;max-width:none}
+#dna-book #dna-photo-8{aspect-ratio:1676000/1062000}
+#dna-book #dna-photo-9{aspect-ratio:1652000/1057000}
+#dna-book #dna-photo-10{aspect-ratio:1670000/1063000}
+#dna-book #dna-photo-11{aspect-ratio:1655000/1057000}
+#dna-book #dna-photo-12{aspect-ratio:1675000/1060000}
+#dna-book #dna-photo-13{aspect-ratio:1670000/1051000}
+#dna-book #dna-photo-14{aspect-ratio:1677000/1069000}
+#dna-book #dna-photo-15{aspect-ratio:1537809/114383}
+#dna-book #dna-photo-15 img{position:absolute;width:109.0512541%;left:-4.9073064%;top:0.0000000%;max-height:none;max-width:none}
+#dna-book #dna-photo-16{aspect-ratio:720006/167268}
+#dna-book #dna-photo-16 img{position:absolute;width:230.4147465%;left:-2.7649770%;top:-519.4968553%;max-height:none;max-width:none}
+#dna-book #dna-photo-17{aspect-ratio:1689000/1062000}
+#dna-book #dna-photo-18{aspect-ratio:1659000/1052000}
+#dna-book #dna-photo-19{aspect-ratio:1644000/1051000}
+#dna-book #dna-photo-20{aspect-ratio:1694000/1061000}
+#dna-book #dna-photo-21{aspect-ratio:1686000/1063000}
+#dna-book #dna-photo-22{aspect-ratio:1665000/1052000}
+#dna-book #dna-photo-23{aspect-ratio:1640000/1049000}
+#dna-book #dna-photo-24{aspect-ratio:1688000/1057000}
+#dna-book #dna-photo-25{aspect-ratio:1697000/1065000}
+#dna-book #dna-photo-26{aspect-ratio:417183/164610}
+#dna-book #dna-photo-26 img{position:absolute;width:404.8582996%;left:-296.3562753%;top:-54.8387097%;max-height:none;max-width:none}
+#dna-book #dna-photo-27{aspect-ratio:1668000/1053000}
+#dna-book #dna-photo-28{aspect-ratio:1662000/1044000}
+#dna-book #dna-photo-29{aspect-ratio:395556/389412}
+#dna-book #dna-photo-29 img{position:absolute;width:420.1680672%;left:-20.5882353%;top:-13.6729223%;max-height:none;max-width:none}
+#dna-book #dna-photo-30{aspect-ratio:448740/359136}
+#dna-book #dna-photo-30 img{position:absolute;width:370.3703704%;left:-253.7037037%;top:-14.5348837%;max-height:none;max-width:none}
+#dna-book #dna-photo-31{aspect-ratio:1677000/1003000}
+#dna-book #dna-photo-32{aspect-ratio:1682000/1009000}
+#dna-book #dna-photo-33{aspect-ratio:524784/359204}
+#dna-book #dna-photo-33 img{position:absolute;width:320.5128205%;left:-6.7307692%;top:-125.5617978%;max-height:none;max-width:none}
+#dna-book #dna-photo-34{aspect-ratio:1019616/170510}
+#dna-book #dna-photo-34 img{position:absolute;width:164.4736842%;left:-10.1973684%;top:-487.6470588%;max-height:none;max-width:none}
+#dna-book #dna-photo-35{aspect-ratio:742744/124025}
+#dna-book #dna-photo-35 img{position:absolute;width:220.2643172%;left:-58.3700441%;top:-726.4462810%;max-height:none;max-width:none}
+#dna-book #dna-photo-36{aspect-ratio:1636000/1025000}
+#dna-book #dna-photo-37{aspect-ratio:1619000/1011000}
+#dna-book #dna-photo-38{aspect-ratio:1652000/1049000}
+#dna-book #dna-photo-39{aspect-ratio:1082060/215045}
+#dna-book #dna-photo-39 img{position:absolute;width:152.6717557%;left:-52.2137405%;top:-386.8292683%;max-height:none;max-width:none}
+#dna-book #dna-photo-40{aspect-ratio:1663000/1067000}
+#dna-book #dna-photo-41{aspect-ratio:1600000/1013000}
+#dna-book #dna-photo-42{aspect-ratio:1666000/1057000}
+#dna-book #dna-photo-43{aspect-ratio:1670000/1064000}
+#dna-book #dna-photo-44{aspect-ratio:1665000/1053000}
+#dna-book #dna-photo-45{aspect-ratio:729270/82134}
+#dna-book #dna-photo-45 img{position:absolute;width:228.3105023%;left:-62.3287671%;top:-1180.7692308%;max-height:none;max-width:none}
+#dna-book #dna-photo-46{aspect-ratio:1669000/1056000}
+#dna-book #dna-photo-47{aspect-ratio:1660000/1044000}
+#dna-book #dna-photo-48{aspect-ratio:1661000/1035000}
+#dna-book #dna-photo-49{aspect-ratio:1664000/1040000}
+#dna-book #dna-photo-50{aspect-ratio:1684000/1039000}
+#dna-book #dna-photo-51{aspect-ratio:1681000/1032000}
+#dna-book #dna-photo-52{aspect-ratio:389004/487291}
+#dna-book #dna-photo-52 img{position:absolute;width:432.9004329%;left:-331.1688312%;top:-20.0426439%;max-height:none;max-width:none}
+#dna-book #dna-photo-53{aspect-ratio:838819/279672}
+#dna-book #dna-photo-53 img{position:absolute;width:200.4008016%;left:-3.8076152%;top:-265.3136531%;max-height:none;max-width:none}
+#dna-book #dna-photo-54{aspect-ratio:526032/350790}
+#dna-book #dna-photo-54 img{position:absolute;width:320.5128205%;left:-5.7692308%;top:-7.2727273%;max-height:none;max-width:none}
+#dna-book #dna-photo-55{aspect-ratio:1686000/1063000}
+#dna-book #dna-photo-56{aspect-ratio:1651000/1059000}
+#dna-book #dna-photo-57{aspect-ratio:1652000/1057000}
+#dna-book #dna-photo-58{aspect-ratio:1682000/1001000}
+#dna-book #dna-photo-59{aspect-ratio:1676000/1062000}
+#dna-book #dna-photo-60{aspect-ratio:1675000/1060000}
+#dna-book #dna-photo-61{aspect-ratio:1670000/1051000}
+#dna-book #dna-photo-62{aspect-ratio:1677000/1069000}
+#dna-book #dna-photo-63{aspect-ratio:1659000/1052000}
+#dna-book #dna-photo-64{aspect-ratio:1689000/1062000}
+#dna-book #dna-photo-65{aspect-ratio:1644000/1051000}
+#dna-book #dna-photo-66{aspect-ratio:1694000/1061000}
+#dna-book #dna-photo-67{aspect-ratio:1697000/1065000}
+#dna-book #dna-photo-68{aspect-ratio:1668000/1053000}
+#dna-book #dna-photo-69{aspect-ratio:1662000/1044000}
+#dna-book #dna-photo-70{aspect-ratio:1677000/1003000}
+#dna-book #dna-photo-71{aspect-ratio:1682000/1009000}
+#dna-book #dna-photo-72{aspect-ratio:1636000/1025000}
+#dna-book #dna-photo-73{aspect-ratio:1619000/1011000}
+#dna-book #dna-photo-74{aspect-ratio:1652000/1049000}
+#dna-book #dna-photo-75{aspect-ratio:1663000/1067000}
+#dna-book #dna-photo-76{aspect-ratio:1600000/1013000}
+#dna-book #dna-photo-77{aspect-ratio:1666000/1057000}
+#dna-book #dna-photo-78{aspect-ratio:1670000/1064000}
+#dna-book #dna-photo-79{aspect-ratio:1665000/1053000}
+#dna-book #dna-photo-80{aspect-ratio:1669000/1056000}
+#dna-book #dna-photo-81{aspect-ratio:1660000/1044000}
+#dna-book #dna-photo-82{aspect-ratio:1664000/1043000}
+#dna-book #dna-photo-83{aspect-ratio:1684000/1039000}
+#dna-book #dna-photo-84{aspect-ratio:1695000/1015000}
+#dna-book #dna-photo-85{aspect-ratio:1650000/1059000}
+#dna-book #dna-photo-86{aspect-ratio:1660000/1065000}
+#dna-book #dna-photo-87{aspect-ratio:1647000/1076000}
+#dna-book #dna-photo-88{aspect-ratio:1621000/1030000}
+#dna-book #dna-photo-89{aspect-ratio:1651000/1073000}
+#dna-book #dna-photo-90{aspect-ratio:1597000/1052000}
+#dna-book #dna-photo-91{aspect-ratio:1661000/1056000}
+#dna-book #dna-photo-92{aspect-ratio:1595000/1059000}
+#dna-book #dna-photo-93{aspect-ratio:1674000/989000}
+#dna-book #dna-photo-94{aspect-ratio:997000/1800000}
+#dna-book #dna-photo-95{aspect-ratio:1618000/1003000}
+#dna-book #dna-photo-96{aspect-ratio:1639000/1038000}
+#dna-book #dna-photo-97{aspect-ratio:1664000/1066000}
+#dna-book #dna-photo-98{aspect-ratio:1651000/978000}
+#dna-book #dna-photo-99{aspect-ratio:1651000/976000}
+#dna-book #dna-photo-100{aspect-ratio:1674000/1060000}
+#dna-book #dna-photo-101{aspect-ratio:1664000/1075000}
+#dna-book #dna-photo-102{aspect-ratio:1658000/1071000}
+#dna-book #dna-photo-103{aspect-ratio:1681000/1067000}
+#dna-book #dna-photo-104{aspect-ratio:1704000/1026000}
+#dna-book #dna-photo-105{aspect-ratio:1704000/1011000}
+#dna-book #dna-photo-106{aspect-ratio:1663000/1093000}
+#dna-book #dna-photo-107{aspect-ratio:1658000/970000}
+#dna-book #dna-photo-108{aspect-ratio:1726000/1074000}
+#dna-book #dna-photo-109{aspect-ratio:1674000/1059000}
+#dna-book #dna-photo-110{aspect-ratio:1602000/986000}
+#dna-book #dna-photo-111{aspect-ratio:1668000/1054000}
+#dna-book #dna-photo-112{aspect-ratio:1665000/1066000}
+#dna-book #dna-photo-113{aspect-ratio:1625000/1036000}
+#dna-book #dna-photo-114{aspect-ratio:1638000/1086000}
+#dna-book #dna-photo-115{aspect-ratio:1642000/1060000}
+#dna-book #dna-photo-116{aspect-ratio:1800000/1023000}
+#dna-book #dna-photo-117{aspect-ratio:1659000/1060000}
+#dna-book #dna-photo-118{aspect-ratio:1616000/998000}
+#dna-book #dna-photo-119{aspect-ratio:1643000/1064000}
+#dna-book #dna-photo-120{aspect-ratio:1666000/1029000}
+#dna-book #dna-photo-121{aspect-ratio:1615000/1017000}
+#dna-book #dna-photo-122{aspect-ratio:1651000/1060000}
