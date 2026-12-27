@@ -1,0 +1,52 @@
+.story .prose{font-size:clamp(19px,2.2vw,21px);line-height:1.56}
+.story .prose p,.story .prose li{line-height:1.56}
+.story .prose p,.story .prose h2,.story .prose ul,.story .prose blockquote,.story .prose details{max-width:680px;margin-left:auto;margin-right:auto}
+.story .prose h2{font:normal clamp(30px,4vw,42px)/1.16 Georgia,serif;text-wrap:balance;color:var(--accent)}
+.story .prose blockquote{font-size:1.1em;font-style:italic;line-height:1.52}
+.story .prose figure{margin:1.6em auto}
+.story .prose figcaption,#dna-nine-entries p{font:16px/1.5 system-ui,sans-serif;margin:12px auto 0;text-align:left;color:var(--ink)}
+.story .prose details{border-top:1px solid var(--line);font:17px/1.55 system-ui,sans-serif}
+.story .prose summary{font-weight:600;cursor:pointer;padding:15px 0;color:var(--accent)}
+.story .prose [id^=dna-nine-question]{font-size:1.2em;font-weight:bold;color:var(--accent);text-wrap:balance}
+#dna-nine-dek{font:italic clamp(25px,2.65vw,31px)/1.35 Georgia,serif;text-wrap:balance}
+#dna-nine-entries,#dna-nine-sources,#dna-nine-family figure{max-width:680px;margin:30px auto}
+#dna-nine-entries a+a{margin-top:12px}
+#dna-nine-reply{border-left:3px solid var(--accent);padding:9px 0 9px 20px}
+#dna-nine-postcard{display:grid;grid-template-columns:1.22fr 1fr;align-items:start;gap:22px;margin:2em auto}
+#dna-nine-postcard figure{margin:0;min-width:0;width:100%}
+[id^=dna-nine-pic-]{position:relative;overflow:hidden;display:block;width:100%;cursor:zoom-in;box-shadow:0 0 0 1px #6b54412b}
+.story .prose [id^=dna-nine-pic-] img,#nine-view [id^=dna-nine-pic-] img{position:absolute;max-height:none;max-width:none;object-fit:fill;display:block;transform-origin:0 0;margin:0;border-radius:0}
+#nine-view{background:#162823;color:white;border:0;width:96vw;max-width:none;height:94vh;height:94dvh;max-height:none;padding:0;overflow:hidden}
+#nine-view[open]{display:flex;flex-direction:column}
+#nine-view::backdrop{background:#132520e6}
+#nine-view .nine-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;font:16px/1.4 system-ui,sans-serif}
+#nine-view button{color:white;border:1px solid #a6b6af;padding:10px;border-radius:4px;background:transparent;font:16px system-ui,sans-serif;cursor:pointer}
+#nine-view button:hover{background:#334d46}
+#nine-view .nine-actions{white-space:nowrap}
+#nine-stage{display:flex;flex:1;overflow:auto;overscroll-behavior:contain}
+#nine-stage>div{margin:auto;position:relative;flex:none;overflow:hidden;cursor:zoom-in}
+#nine-stage>div>img{display:block;width:100%;height:100%;max-width:none;max-height:none}
+#nine-stage.big>div{cursor:zoom-out}
+body:has(#nine-view[open]){overflow:hidden}
+@media(max-width:700px){
+ #dna-nine-postcard{display:block}
+ #dna-nine-postcard figure+figure{margin:24px auto}
+ #nine-view .nine-tools{flex-direction:column;padding:9px;font-size:15px}
+ #nine-view button{padding:10px 8px}
+}
+@media print{#nine-view{display:none!important}.story .prose figure,#dna-nine-entries,.story .prose blockquote{break-inside:avoid}}
+
+#dna-nine-pic-1{aspect-ratio:1030/346} #dna-nine-pic-1 img, #nine-stage #dna-nine-pic-1-detail img{width:159.0291262%;height:301.1560694%;left:100.5825243%;top:-371.9653179%;transform:rotate(90deg);}
+#dna-nine-pic-2{aspect-ratio:1166/266} #dna-nine-pic-2 img, #nine-stage #dna-nine-pic-2-detail img{width:328.2161235%;height:975.5639098%;left:-17.4957118%;top:-482.3308271%;}
+#dna-nine-pic-3{aspect-ratio:1433/870} #dna-nine-pic-3 img, #nine-stage #dna-nine-pic-3-detail img{width:129.0997906%;height:135.6321839%;left:-13.7473831%;top:-33.2183908%;}
+#dna-nine-pic-4{aspect-ratio:1055/75} #dna-nine-pic-4 img, #nine-stage #dna-nine-pic-4-detail img{width:100.0000000%;height:100.0000000%;left:0.0000000%;top:0.0000000%;}
+#dna-nine-pic-5{aspect-ratio:1055/75} #dna-nine-pic-5 img, #nine-stage #dna-nine-pic-5-detail img{width:100.0000000%;height:100.0000000%;left:0.0000000%;top:0.0000000%;}
+#dna-nine-pic-6{aspect-ratio:1018/263} #dna-nine-pic-6 img, #nine-stage #dna-nine-pic-6-detail img{width:314.3418468%;height:1010.6463878%;left:-10.2161100%;top:-812.1673004%;}
+#dna-nine-pic-7{aspect-ratio:1309/176} #dna-nine-pic-7 img, #nine-stage #dna-nine-pic-7-detail img{width:280.2139037%;height:1322.1590909%;left:-16.8831169%;top:-709.0909091%;}
+#dna-nine-pic-8{aspect-ratio:1309/63} #dna-nine-pic-8 img, #nine-stage #dna-nine-pic-8-detail img{width:280.2139037%;height:3663.4920635%;left:-17.3414820%;top:-2303.1746032%;}
+#dna-nine-pic-9{aspect-ratio:707/84} #dna-nine-pic-9 img, #nine-stage #dna-nine-pic-9-detail img{width:518.8118812%;height:2770.2380952%;left:-358.9816124%;top:-1483.3333333%;}
+#dna-nine-pic-10{aspect-ratio:707/65} #dna-nine-pic-10 img, #nine-stage #dna-nine-pic-10-detail img{width:518.8118812%;height:3550.7692308%;left:-357.2842999%;top:-2229.2307692%;}
+#dna-nine-pic-11{aspect-ratio:1082/108} #dna-nine-pic-11 img, #nine-stage #dna-nine-pic-11-detail img{width:297.5970425%;height:2472.2222222%;left:-13.1238447%;top:-1038.8888889%;}
+#dna-nine-pic-12{aspect-ratio:1636/1038} #dna-nine-pic-12 img, #nine-stage #dna-nine-pic-12-detail img{width:100.0000000%;height:100.0000000%;left:0.0000000%;top:0.0000000%;}
+#dna-nine-pic-13{aspect-ratio:1042/1638} #dna-nine-pic-13 img, #nine-stage #dna-nine-pic-13-detail img{width:157.1976967%;height:63.6141636%;left:100.0000000%;top:0.0000000%;transform:rotate(90deg);}
+#dna-nine-pic-14{aspect-ratio:1030/349} #dna-nine-pic-14 img, #nine-stage #dna-nine-pic-14-detail img{width:159.0291262%;height:298.5673352%;left:100.6796117%;top:-38.1088825%;transform:rotate(90deg);}
