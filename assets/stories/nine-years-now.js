@@ -1,5 +1,5 @@
 (()=>{
- const sizes={"dna-nine-pic-1":[1030,346,true],"dna-nine-pic-2":[1166,266,true],"dna-nine-pic-3":[1433,870,true],"dna-nine-pic-4":[1055,75,false],"dna-nine-pic-5":[1055,75,false],"dna-nine-pic-6":[1018,263,true],"dna-nine-pic-7":[1309,176,true],"dna-nine-pic-8":[1309,63,true],"dna-nine-pic-9":[707,84,true],"dna-nine-pic-10":[707,65,true],"dna-nine-pic-11":[1082,108,true],"dna-nine-pic-12":[1636,1038,false],"dna-nine-pic-13":[1042,1638,true],"dna-nine-pic-14":[1030,349,true]};
+ const sizes={"dna-nine-pic-1":[1636,1038,false],"dna-nine-pic-2":[1042,1638,true],"dna-nine-pic-3":[1166,266,true],"dna-nine-pic-4":[1433,870,true],"dna-nine-pic-5":[1055,75,false],"dna-nine-pic-6":[1055,75,false],"dna-nine-pic-7":[1030,346,true],"dna-nine-pic-8":[1430,263,true],"dna-nine-pic-9":[430,429,true],"dna-nine-pic-10":[430,46,true],"dna-nine-pic-11":[1309,176,true],"dna-nine-pic-12":[1309,63,true],"dna-nine-pic-13":[707,84,true],"dna-nine-pic-14":[707,65,true],"dna-nine-pic-15":[1082,108,true],"dna-nine-pic-16":[1253,118,true],"dna-nine-pic-17":[1030,349,true]};
  const dlg=document.createElement('dialog');
  if(!dlg.showModal)return;
  dlg.id='nine-view';dlg.setAttribute('aria-labelledby','nine-note');
