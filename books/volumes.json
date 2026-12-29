@@ -1,0 +1,63 @@
+{
+  "title": "The Postcard Makers of Prince Edward Island",
+  "author": "Phil Culhane",
+  "edition": "December 2026",
+  "volumes": [
+    {
+      "title": "Carter & Co.",
+      "file": "Carter-and-Co",
+      "blurb": "Souvenir cards, numbered views and the Crown portfolio",
+      "pages": 76,
+      "size": 71.0
+    },
+    {
+      "title": "Haszard & Moore",
+      "file": "Haszard-and-Moore",
+      "blurb": "Printers, stationers, importers and booksellers",
+      "pages": 16,
+      "size": 11.4
+    },
+    {
+      "title": "J. D. Taylor",
+      "file": "J-D-Taylor",
+      "blurb": "Taylor’s Book Store and the J.D.T. numbers",
+      "pages": 24,
+      "size": 17.3
+    },
+    {
+      "title": "R. F. Maddigan",
+      "file": "R-F-Maddigan",
+      "blurb": "Island views, fox ranches and the R.F.M. numbers",
+      "pages": 28,
+      "size": 18.3
+    },
+    {
+      "title": "Boston 5 and 10 Cent Department Store",
+      "file": "Boston-5-and-10",
+      "blurb": "Raphael Tuck & Sons, Excelsior series 1012",
+      "pages": 12,
+      "size": 8.3
+    },
+    {
+      "title": "Prince County",
+      "file": "Prince-County",
+      "blurb": "P. N. Enman, W. H. Jardine, Buote & Gallant and others",
+      "pages": 32,
+      "size": 23.7
+    },
+    {
+      "title": "Queens County",
+      "file": "Queens-County",
+      "blurb": "Maritime Stationers Ltd., Island Wholesale and others",
+      "pages": 20,
+      "size": 10.5
+    },
+    {
+      "title": "Kings County",
+      "file": "Kings-County",
+      "blurb": "J. W. Carruthers, M. A. Paquet, A. Maclean & Co. and others",
+      "pages": 20,
+      "size": 12.3
+    }
+  ]
+}
