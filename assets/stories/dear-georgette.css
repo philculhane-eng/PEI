@@ -1,0 +1,225 @@
+#dna-fr-0:not([data-active]),#dna-fr-1:not([data-active]),#dna-g-30:not([data-active]),#dna-fr-2:not([data-active]),#dna-fr-3:not([data-active]),#dna-g-70:not([data-active]),#dna-g-81:not([data-active]),#dna-fr-4:not([data-active]),#dna-fr-5:not([data-active]),#dna-fr-6:not([data-active]),#dna-g-123:not([data-active]),#dna-fr-7:not([data-active]),#dna-fr-8:not([data-active]),#dna-g-159:not([data-active]),#dna-g-170:not([data-active]),#dna-fr-9:not([data-active]),#dna-g-211:not([data-active]),#dna-g-222:not([data-active]),#dna-g-247:not([data-active]),#dna-g-258:not([data-active]),#dna-fr-10:not([data-active]),#dna-g-367:not([data-active]),#dna-g-378:not([data-active]),#dna-fr-11:not([data-active]),#dna-g-415:not([data-active]),#dna-g-426:not([data-active]),#dna-fr-12:not([data-active]),#dna-g-459:not([data-active]),#dna-g-470:not([data-active]),#dna-fr-13:not([data-active]),#dna-fr-14:not([data-active]),#dna-g-513:not([data-active]),#dna-g-524:not([data-active]),#dna-fr-15:not([data-active]){display:none!important}
+#voyage{--sea:#193f43;--rust:#8c3a22;--line:#cdc6b3;--quiet:#4f5b54;--sheet:#faf7ef;--face:-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;margin:46px auto 42px;font:15px/1.36 var(--face);color:var(--sea);container-type:inline-size;scroll-margin:18px;break-inside:avoid}
+#voyage button{font:inherit;color:inherit}
+#voyage button:hover,#voyage a:hover{color:var(--rust);text-decoration-color:currentColor}
+#voyage img{display:block;box-shadow:none;width:100%;height:auto}
+.vm-head,.vm-act,.vm-key{display:flex;align-items:baseline;justify-content:space-between;gap:6px 15px;flex-wrap:wrap}
+.vm-head{align-items:flex-end;border-top:3px double var(--line);padding:15px 0}
+.vm-over{color:var(--rust);font:bold 11px/1.4 var(--face);text-transform:uppercase;letter-spacing:.155em}
+#voyage h3{font:normal clamp(25px,3.5cqw,38px)/1.12 Georgia,serif;letter-spacing:-.025em;margin:5px 0 0;text-wrap:balance}
+.vm-head a{font-size:14px;padding-bottom:3px}
+.vm-body{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(296px,1fr);gap:2.2%;align-items:start}
+.vm-map,.vm-reader{min-width:0}
+.vm-ocean{position:relative;container-type:inline-size}
+.vm-inset{position:absolute;width:38.444%;bottom:3.9%;right:2.8%;box-shadow:0 0 0 4px #faf7ef,0 0 0 5px #889884}
+.vm-place{position:absolute;width:0;height:0;font:600 clamp(13px,2.53cqw,22px)/1.07 Georgia,serif;z-index:1;--x:0px;--y:0px}
+#voyage .vm-place button{white-space:nowrap;position:absolute;transform:translate(var(--x),var(--y));padding:.28em .4em;text-align:center;text-decoration:none;background:#fbf8eaf2;box-shadow:0 1px 2px #424b4233;border-radius:2px}
+#voyage .vm-place button:hover,#voyage .vm-place button:focus-visible{background:#fffdf4;box-shadow:0 0 0 1px currentColor}
+#voyage .vm-place small{display:block;font:500 .735em/1.25 var(--face);margin-top:.12em;color:#464f45}
+.vm-place.vm-hot button{font-weight:700}
+.vm-place:has(.stamp) button{color:var(--rust)!important}
+.vm-dot{display:inline-block;height:.79em;width:.79em;background:#faf7ef;border:1.65px solid #344e4d;border-radius:50%;box-sizing:border-box;vertical-align:middle;margin-right:.42em;transform:translateY(-.045em)}
+.vm-dot.pen{background:#164d51;border-color:#164d51}
+.vm-dot.stamp{background:#fcedd3;box-shadow:0 0 0 1.3px #fcedd3,0 0 0 2.8px #963c22;border:1.8px solid #963c22}
+.vm-place .vm-dot{position:absolute;transform:translate(-50%,-50%);box-shadow:0 0 0 2px #faf7ef}
+.vm-place .vm-dot.stamp{box-shadow:0 0 0 1.5px #fcedd3,0 0 0 3.5px #963c22,0 0 0 5px #faf7ef}
+.vm-ny,.vm-va{--x:1em;--y:-50%}
+.vm-pe{--x:calc(-100% - .96em);--y:-74%}
+.vm-cb{--x:-45%;--y:.93em}
+.vm-sj{--x:-46%;--y:.95em}
+.vm-sp{--x:-66%;--y:calc(-100% - .9em);font-size:clamp(12px,2.05cqw,18px)}
+.vm-fr,.vm-cu{font-size:clamp(12px,2.12cqw,18px)}
+.vm-fr{--x:calc(-100% - .85em);--y:-70%}
+.vm-cu{--x:.91em;--y:-61%}
+.vm-key{justify-content:center;align-items:center;padding:13px 0 7px;font-size:13px;gap:6px 22px;color:var(--quiet)}
+.vm-choose{display:grid;grid-template-columns:32px minmax(0,1fr) 32px;align-items:center;gap:4px;margin:0 0 10px}
+.vm-choose select{background:transparent;border:solid var(--line);border-width:0 0 1px;color:var(--sea);padding:5px 0;font:600 15px/1.45 var(--face);width:100%;min-width:0;text-overflow:ellipsis;cursor:pointer}
+#voyage .vm-choose button{text-decoration:none;font-size:22px;min-height:34px;line-height:1}
+.vm-photo{height:clamp(180px,19.95cqw,269px);display:flex;align-items:center;justify-content:center}
+.vm-photo a{width:100%;height:100%;display:block;cursor:zoom-in}
+#voyage .vm-photo img{height:100%;object-fit:contain;filter:drop-shadow(0 2px 3px #34200821)}
+.vm-act{font-size:14px;margin:7px 0 10px}
+.vm-text dl{display:grid;grid-template-columns:max-content auto;gap:5px 10px;align-items:baseline;margin:0;border-block:1px solid var(--line);padding:10px 0;font-size:14px}
+.vm-text dt{font-weight:600;font-size:13px}
+.vm-text dt:first-child{padding-left:1.21em}
+.vm-text dd{margin:0;color:#353b34}
+.vm-note{color:#343a34;font:17px/1.36 Georgia,serif;margin-top:10px}
+.vm-days{display:flex;align-items:stretch;justify-content:space-between;gap:0;flex-wrap:wrap;padding:10px 0;margin-top:13px;border-block:1px solid var(--line)}
+#voyage .vm-days button{flex:1 0 auto;color:var(--quiet);text-decoration:none;font-size:13px;text-align:center;padding:5px 8px;border-inline-start:1px solid var(--line);line-height:1.5}
+#voyage .vm-days button:first-child{border:0}
+#voyage .vm-days b{display:block;color:var(--sea);font:600 16px/1.35 Georgia,serif}
+#voyage .vm-days button:hover b,#voyage .vm-days button[aria-pressed=true] b{color:var(--rust);text-decoration:underline;text-underline-offset:.15em}
+#voyage .vm-days button[aria-pressed=true]{color:var(--rust)}
+.vm-caption{margin:13px 0 6px;color:var(--quiet);text-wrap:pretty}
+.vm-credit{font-size:12px;color:var(--quiet)}
+@container (max-width:934px){
+.vm-body{display:block}
+.vm-reader{display:grid;grid-template-columns:40% minmax(0,1fr);column-gap:24px;align-items:start;border-top:1px solid var(--line);margin:8px auto 0;padding-top:10px}
+.vm-text{grid-column:2;grid-row:1/4}
+.vm-text dl{border-top:0}
+.vm-photo{height:25cqw}
+#voyage .vm-days b{font-size:14px}
+#voyage .vm-days button{font-size:12px;padding:4px}
+}
+@container(max-width:660px){
+.vm-days{display:none}
+.vm-inset{width:42%}
+.vm-place{font-size:2.92cqw}
+.vm-sp{font-size:2.55cqw}
+.vm-fr,.vm-cu{font-size:2.62cqw}
+.vm-key{gap:6px 12px;font-size:12px}
+.vm-caption{font-size:14px;border-top:1px solid var(--line);padding-top:10px}
+.vm-reader{display:block;max-width:400px}
+.vm-photo{height:min(61cqw,246px)}
+.vm-text dl{border-top:1px solid var(--line)}
+.vm-choose select{font-size:16px}
+.vm-head{align-items:start;gap:8px;padding-bottom:10px}
+}
+@container(max-width:492px){
+.vm-place{font-size:3.65cqw}
+.vm-inset{position:relative;bottom:auto;right:auto;width:100%;margin:5px auto 0;box-shadow:none}
+.vm-inset img{max-height:none}
+.vm-fr,.vm-cu{font-size:4.25cqw}
+#voyage .vm-place small{display:none}
+#voyage .vm-inset small{display:block}
+.vm-pe{--y:-50%}
+.vm-sj{--x:-63%;--y:1em}
+.vm-sp{--x:-65%;font-size:3.55cqw}
+#voyage .vm-place button{padding:.4em}
+.vm-key{font-size:11px;gap:7px 10px}
+.vm-key span{white-space:nowrap}
+}
+@media print{
+#voyage{print-color-adjust:exact;-webkit-print-color-adjust:exact;max-width:100%;margin:10pt auto}
+#voyage .vm-place button{display:block}
+#voyage .vm-head a,#voyage .vm-choose,#voyage .vm-turn,#voyage .vm-days{display:none}
+#voyage .vm-body{display:grid;grid-template-columns:2fr 1fr}
+#voyage .vm-reader{display:block;margin:0;padding:0;border:0}
+#voyage .vm-photo{height:17cqw}
+#voyage .vm-text dl{display:block;font-size:9pt}
+#voyage .vm-text dt{font-size:9pt;padding:0}
+#voyage .vm-note,#voyage .vm-caption{font-size:10pt}
+#voyage .vm-place{font-size:2.4cqw}
+#voyage .vm-sp,#voyage .vm-cu,#voyage .vm-fr{font-size:2.1cqw}
+}
+.vm-extent{position:relative}
+.vm-extent picture{display:block}
+.vm-place{pointer-events:none}
+.vm-place button,.vm-place .vm-dot{pointer-events:auto;cursor:pointer}
+.vm-place .vm-dot{z-index:1}
+.vm-sp{--x:-69%;--y:calc(-100% - 1em)}
+.vm-sj{--x:-42%}
+.vm-cb{--x:-32%}
+.vm-va{--y:-29%}
+.vm-place.vm-highlight button{outline:1px solid;outline-offset:1px}
+@container (max-width:660px){
+ .vm-sj{--x:-53%;--y:2em}
+ .vm-cb{--x:-51%;--y:1.35em}
+ .vm-va{--y:-52%}
+ .vm-sp{--x:-70%;--y:calc(-100% - .87em)}
+ .vm-head a{font-size:13px}
+ .vm-choose{grid-template-columns:40px minmax(0,1fr) 40px}
+ #voyage .vm-choose button{min-height:42px}
+ .vm-note{font-size:16px}
+ .vm-use-days{display:none}
+ .vm-choose select{font-size:15px}
+}
+@container (max-width:492px){
+ .vm-sj{--x:-54%;--y:1.85em}
+ .vm-sp{--x:-91%;--y:calc(-100% - .85em)}
+ .vm-cb{--x:-37%;--y:1.04em}
+ .vm-ny,.vm-va{--x:1em;--y:-50%}
+}
+#dna-writers{max-width:var(--book);margin:30px auto;font:16px/1.46 var(--sans);color:#3c4843;border-block:1px solid var(--line);padding:14px 0}
+#dna-writers[open]{max-width:965px}
+#dna-writers summary,#dna-writers p{max-width:var(--book);margin-inline:auto}
+#dna-writers p:last-child{margin-bottom:2px}
+.vm-pair{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:22px;margin-block:20px 25px}
+.vm-pair b{color:var(--deep)}
+@media(max-width:680px){.vm-pair{grid-template-columns:1fr}}
+@media print{#dna-writers{display:none}}
+#dna-monkey{scroll-margin-top:1.5em;border-top:1px solid var(--line);margin-top:22px;padding:18px 0 0}
+#dna-monkey h3{font:normal clamp(25px,3vw,34px)/1.19 Georgia,serif;color:var(--deep);max-width:var(--book);margin:0 auto 14px}
+#dna-monkey .signatures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px auto}
+#dna-monkey svg{display:block;width:100%;height:auto;box-shadow:0 1px 6px #44301418}
+#dna-monkey figcaption{font-size:14px}
+@media(max-width:680px){
+ #dna-monkey .signatures{grid-template-columns:1fr;gap:17px}
+}
+
+body[data-story="dear-georgette"] .story{max-width:1140px;margin:auto}
+body[data-story="dear-georgette"] .story>h1{margin:10px 0 34px;max-width:none;font:normal clamp(44px,6.6vw,78px)/1.04 Georgia,serif;letter-spacing:-.038em}
+#dna-georgette{--deep:#193f43;--brown:#883e28;--line:#cdc6b3;--book:685px;--sans:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font:21px/1.58 Georgia,serif;color:#292b26}
+#dna-georgette [hidden]{display:none!important}
+#dna-georgette a,#dna-georgette button{color:var(--deep);text-decoration:underline;text-underline-offset:.2em;text-decoration-color:#a3aca1;text-decoration-thickness:1px}
+#dna-georgette button{background:transparent;border:0;cursor:pointer;padding:2px 0;font:inherit}
+#dna-georgette :is(button,a,summary):hover{color:var(--brown);text-decoration-color:currentColor}
+#dna-georgette p{margin:1em 0;line-height:inherit;text-wrap:pretty}
+#dna-georgette .dg-section>p,#dna-georgette h2,#dna-georgette blockquote,#dna-georgette .dg-aside,#dna-cards,#dna-end{max-width:var(--book);margin-left:auto;margin-right:auto}
+#dna-georgette h2{font:normal clamp(32px,4vw,46px)/1.1 Georgia,serif;letter-spacing:-.028em;color:var(--deep);margin-block:1.3em .6em}
+#dna-georgette .lead{display:grid;grid-template-columns:.95fr 1.24fr;gap:4%;align-items:center;margin:0 auto 40px}
+#dna-georgette .lead>*{min-width:0}
+#dna-georgette .letter>p{font-size:19px;line-height:1.48}
+#dna-georgette blockquote{margin-block:27px;border-left:2px solid #b87759;color:var(--deep);padding:1px 0 1px 24px;font:italic 24px/1.49 Georgia,serif}
+#dna-georgette .letter blockquote{font-size:clamp(21px,2vw,25px);line-height:1.38;margin:0;padding-left:18px}
+#dna-georgette blockquote p{margin:0}
+#dna-georgette blockquote p+p{margin-top:.5em}
+#dna-georgette .dg-footer,#dna-georgette .buttons,#dna-georgette #dna-end{display:flex;gap:4px 17px;flex-wrap:wrap;align-items:baseline;font:14px/1.45 var(--sans);margin-top:8px}
+#dna-georgette figure{margin:0;min-width:0}
+#dna-georgette img{margin:0;max-height:none;width:100%;height:auto;display:block}
+#dna-georgette .sourcepic,#dna-georgette .spread{margin:38px auto;max-width:1020px}
+#dna-georgette .single,#dna-georgette .sourcepic{max-width:785px}
+#dna-georgette .lead .spread{margin:0;width:100%}
+#dna-georgette .twins{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+#dna-georgette .uneven{grid-template-columns:.43fr 1fr;max-width:900px}
+#dna-georgette .scan{display:block;cursor:zoom-in;max-width:100%;box-shadow:0 4px 14px #47352415,0 0 0 1px #88795f33}
+#dna-georgette .inverted img{transform:rotate(180deg)}
+#dna-georgette figcaption{margin:10px 0 0;font:14px/1.5 var(--sans);color:#505c55;text-align:left}
+#dna-georgette figcaption>span{display:block}
+#dna-georgette .record{font-weight:bold;white-space:nowrap}
+#dna-georgette .echo{font-size:1.3em;color:var(--brown);margin-bottom:0}
+#dna-georgette .reply{margin-top:0}
+#dna-georgette summary{cursor:pointer;font-weight:600;color:var(--deep)}
+#dna-georgette .dg-aside,#dna-cards{font:16px/1.55 var(--sans);padding:16px 0;border-block:1px solid var(--line);color:#3c4843}
+#dna-cards{margin-top:44px;border-bottom:0}
+#dna-cards details{padding-block:9px;border-bottom:1px solid var(--line)}
+#dna-cards h4,#dg-reader h4{margin:1.1em 0 .25em;color:var(--brown);font:600 16px var(--sans)}
+#dna-cards h4+p,#dg-reader h4+p{white-space:pre-line;margin:.4em 0 1em;font:19px/1.55 Georgia,serif}
+#dna-georgette #dna-end{margin:1.6em auto 2.3em;justify-content:space-between}
+#dna-georgette #voyage img{margin:0;box-shadow:none}
+#dna-georgette .vm-photo img{height:100%}
+#dna-georgette #voyage .vm-place button{color:inherit;font:inherit}
+#dna-georgette #voyage .vm-days button{padding:8px 3px}
+#dna-georgette dialog{border:0;padding:0;background:#fffdf7;color:#293932;border-radius:5px;box-shadow:0 9px 44px #1829284d;overscroll-behavior:contain;max-width:96vw;max-height:94vh;max-height:94dvh;width:1050px;font:16px/1.44 var(--sans)}
+#dna-georgette dialog::backdrop{background:#132423bf}
+html:has(#dna-georgette dialog[open]){overflow:hidden}
+#dna-georgette #dg-large{padding:12px 22px;width:1480px}
+#dg-large #voyage{margin:0}
+#dna-georgette .dg-head,#dna-georgette .dg-controls{padding:10px 16px;display:flex;gap:6px 19px;align-items:center;flex-wrap:wrap}
+#dna-georgette .dg-head{position:sticky;top:0;z-index:2;background:#153f3e;color:white;justify-content:space-between;flex-wrap:nowrap}
+#dna-georgette .dg-head button{color:white;white-space:nowrap}
+#dna-georgette .dg-controls{font-size:15px}
+#dna-georgette .dg-view{overflow:auto;max-height:64vh;background:#eee8da}
+#dna-georgette .dg-stage{position:relative;margin:auto}
+#dna-georgette .dg-stage img{position:absolute;left:50%;top:50%;max-width:none;max-height:none;transform-origin:center}
+#dna-georgette .dg-copy{max-width:705px;margin:auto;padding:0 18px 15px}
+@media(max-width:950px){
+ #dna-georgette .lead{display:block;max-width:var(--book);margin-bottom:25px}
+ #dna-georgette .lead .spread{margin:25px auto}
+}
+@media(max-width:680px){
+ #dna-georgette{font-size:19px;line-height:1.55}
+ #dna-georgette .twins{display:block}
+ #dna-georgette .twins figure+figure{margin-top:24px}
+ #dna-georgette .uneven figure:first-child{max-width:310px;margin:auto}
+ #dna-georgette .letter blockquote,#dna-georgette blockquote{font-size:21px;padding-left:16px}
+ #dna-georgette .spread,#dna-georgette .sourcepic{margin:26px auto}
+ #dna-georgette .dg-controls{gap:6px 13px;font-size:14px}
+ #dna-georgette #dg-large{padding:10px}
+}
+@media print{
+ #dna-georgette{font:12pt/1.5 Georgia,serif}
+ #dna-georgette .lead{display:block}
+ #dna-georgette .buttons,#dna-georgette button,#dna-end{display:none}
+ #dna-georgette figure,#dna-georgette blockquote{break-inside:avoid}
+}
